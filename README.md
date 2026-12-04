@@ -57,6 +57,7 @@ depois do corte não há dado. Limitações e ressalvas estão no fim do noteboo
 ## Arquivos
 - `AGENTS.md`: regras do projeto, lidas pelo agente (Claude Code ou Codex) ao começar.
 - `CLAUDE.md`: aponta para o AGENTS.md.
+- `docs/entregas.md`: o que foi enviado para avaliação em cada parte, com o link e a tag do código entregue.
 - `decisoes.md`: registro das decisões de limpeza e de análise, com motivo, critério e linhas afetadas.
 - `requirements.txt`: versões das bibliotecas Python.
 
