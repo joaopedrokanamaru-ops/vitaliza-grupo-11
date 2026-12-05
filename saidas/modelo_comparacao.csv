@@ -1,0 +1,3 @@
+modelo,AUC_treino,AUC_teste,AP_teste,marcados_0.50,precisao_0.50,recall_0.50,marcados_0.25,precisao_0.25,recall_0.25
+Regressão logística,0.684,0.674,0.225,18,0.389,0.005,1666,0.247,0.28
+Random Forest,0.823,0.705,0.267,0,0.0,0.0,1315,0.292,0.262
