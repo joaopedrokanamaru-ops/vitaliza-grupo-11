@@ -1,0 +1,46 @@
+﻿dimensão,categoria,pct_ativos,assinantes
+Faixa de idade,45-54,29.48,4349
+Faixa de idade,35-44,29.48,4349
+Faixa de idade,55+,24.02,3544
+Faixa de idade,25-34,10.49,1547
+Faixa de idade,não informado,6.08,897
+Faixa de idade,até 24,0.45,67
+Sexo,F,49.81,7348
+Sexo,M,45.45,6705
+Sexo,não informado,4.74,700
+Região,Sudeste,67.66,9982
+Região,Sul,15.37,2267
+Região,Nordeste,8.79,1297
+Região,Centro-Oeste,8.18,1207
+Sistema,android,50.67,7475
+Sistema,ios,49.33,7278
+Canal de aquisição,organico,31.41,4634
+Canal de aquisição,influenciador,16.91,2495
+Canal de aquisição,meta_ads,16.44,2425
+Canal de aquisição,indicacao,15.1,2228
+Canal de aquisição,google_ads,10.38,1532
+Canal de aquisição,parceria_corporativa,9.75,1439
+Canal de cobrança,app_store,36.57,5395
+Canal de cobrança,google_play,33.65,4964
+Canal de cobrança,web_cartao,20.29,2994
+Canal de cobrança,web_pix,9.49,1400
+Plano,anual,57.47,8478
+Plano,mensal,42.53,6275
+Relógio,sem relógio,61.8,9118
+Relógio,garmin,19.51,2878
+Relógio,apple_watch,18.69,2757
+Objetivo declarado (onboarding),não respondeu,30.1,4441
+Objetivo declarado (onboarding),saúde,18.27,2695
+Objetivo declarado (onboarding),peso e forma,12.74,1880
+Objetivo declarado (onboarding),performance,12.07,1780
+Objetivo declarado (onboarding),companhia,12.03,1775
+Objetivo declarado (onboarding),bem-estar mental,10.19,1503
+Objetivo declarado (onboarding),só o evento,4.05,598
+Objetivo declarado (onboarding),outro,0.55,81
+Treino principal (90 dias),corrida,36.32,5358
+Treino principal (90 dias),funcional,23.55,3474
+Treino principal (90 dias),caminhada,12.05,1777
+Treino principal (90 dias),forca,11.92,1759
+Treino principal (90 dias),pedal,9.31,1373
+Treino principal (90 dias),sem treino,5.11,754
+Treino principal (90 dias),yoga,1.75,258
