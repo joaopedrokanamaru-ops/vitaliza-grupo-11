@@ -15,7 +15,7 @@
 **Correção de texto:** nos Inativos, o que subiu com o contato foi desligar a renovação. Cancelar até 30/09 não teve diferença significativa (feedback, item 2.1).
 
 ## Propostas novas
-5. Rodar o k-means sem o `engajamento_ord` e comparar com os grupos atuais antes de começar o modelo (feedback, item 3.3). Responsável: João Pedro, neste PR.
+5. Rodar o k-means sem o `engajamento_ord` e comparar com os grupos atuais antes de começar o modelo (feedback, item 3.3). Responsável: João Pedro, em um PR próprio (#6, em rascunho), que só entra depois da EDA da Fernanda.
 6. Forma de trabalho:
    - cada integrante trabalha no próprio branch e abre PR;
    - outro integrante revisa antes de integrar, em roda: João revisa a Fernanda, a Fernanda revisa o Luca e o Luca revisa o João;
