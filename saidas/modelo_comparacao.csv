@@ -1,3 +1,4 @@
-modelo,AUC_treino,AUC_teste,AP_teste,marcados_0.50,precisao_0.50,recall_0.50,marcados_0.25,precisao_0.25,recall_0.25
-Regressão logística,0.684,0.674,0.225,20,0.4,0.005,1671,0.248,0.282
-Random Forest,0.84,0.705,0.269,2,1.0,0.001,1575,0.291,0.313
+modelo,AUC_teste,AUC_sem_repetidas,AP_teste,saidas_lista_1800,precisao_lista_1800,vezes_o_acaso,recall_lista_1800,nota_media,saida_real,marcados_0.25,precisao_0.25,recall_0.25
+v1 Random Forest (treino 30/06),0.705,0.649,0.269,513,0.285,2.269,0.349,0.153,0.126,1575,0.291,0.313
+v2 Regressão logística,0.629,0.633,0.224,407,0.226,1.8,0.277,0.177,0.126,2299,0.217,0.339
+v2 Random Forest,0.647,0.652,0.256,501,0.278,2.215,0.341,0.172,0.126,2224,0.254,0.385
