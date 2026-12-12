@@ -1,5 +1,5 @@
 ﻿grupo,contas,saida_pct,AUC_v1_random_forest,AUC_logistica,AUC_random_forest
-controle,2948,12.89,0.67,0.693,0.712
-conteudo,2925,13.128,0.736,0.651,0.657
-cupom,2854,11.878,0.692,0.587,0.601
-desafio,2904,10.709,0.716,0.617,0.647
+controle,2948,12.89,0.67,0.72,0.742
+conteudo,2925,13.128,0.736,0.677,0.691
+cupom,2854,11.878,0.692,0.63,0.647
+desafio,2904,10.709,0.716,0.626,0.67
