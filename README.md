@@ -53,6 +53,8 @@ depois do corte não há dado. Limitações e ressalvas estão no fim do noteboo
 - `notebooks/`: notebooks Jupyter de análise, numerados na ordem de execução.
 - `src/`: código Python reutilizável (`engajamento.py`: níveis de engajamento).
 - `saidas/`: resultados (tabelas e gráficos).
+- `deck/`: fonte dos slides (HTML; o PDF sai pelo Chrome com "imprimir em PDF").
+- `docs/atas/`: decisões do grupo, com data e quem combinou o quê.
 
 ## Arquivos
 - `AGENTS.md`: regras do projeto, lidas pelo agente (Claude Code ou Codex) ao começar.
@@ -63,5 +65,7 @@ depois do corte não há dado. Limitações e ressalvas estão no fim do noteboo
 
 ## Como rodar
 Os dados não vão para o GitHub. Cada integrante copia o data room para `dados/brutos/`, instala as
-bibliotecas de `requirements.txt` e roda os notebooks na ordem dos números. O notebook 00 lê só os
-arquivos de `saidas/`, que estão no repositório, e roda sem o data room.
+bibliotecas de `requirements.txt` e roda os notebooks na ordem dos números, com uma exceção: o 11 lê
+`dados/processados/pagamentos_limpo.parquet`, que só o 13 grava, então rode o 13 antes do 11. A sequência
+01 a 10, 12, 13, 11, 14 a 51 foi rodada do zero em 05/12/2026 e reproduz os perfis e a saída histórica
+publicados. O notebook 00 lê só os arquivos de `saidas/`, que estão no repositório, e roda sem o data room.

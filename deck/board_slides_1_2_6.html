@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- Board Deck da parte 2 · slides 1, 2 e 6 (dono: João Pedro).
+     Todo número vem de notebooks/57_numeros_slides_1_2_6.ipynb, exceto onde o rodapé indica outro notebook.
+     Gerar o PDF: Chrome headless com --print-to-pdf; cada página tem 1440 x 810 px. -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Vitaliza · Board Deck · slides 1, 2 e 6</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:1440px 810px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#f6f5f1;color:#1b2333;font-family:Inter,sans-serif}
+.s{position:relative;width:1440px;height:810px;padding:0 96px;break-after:page;overflow:hidden}
+.eyebrow{position:absolute;left:96px;top:56px;font-size:15px;letter-spacing:2.4px;color:#c8372d;font-weight:600}
+h1{position:absolute;left:96px;top:86px;width:1250px;font-family:"Space Grotesk";font-weight:600;font-size:38px;line-height:46px;letter-spacing:-.3px}
+.foot{position:absolute;left:96px;bottom:34px;width:1248px;font-size:13.5px;line-height:19px;color:#4d5565}
+.kpi{border-top:1.5px solid #d6d2cb;padding-top:12px}
+.kpi b{display:block;font-family:"Space Grotesk";font-size:44px;line-height:48px;font-weight:600}
+.kpi span{font-size:16px;line-height:22px;color:#2b3242}
+.box h3{font-size:15px;letter-spacing:2.2px;color:#c8372d;font-weight:600;margin-bottom:6px}
+.box p{font-size:16.5px;line-height:23.5px;color:#2b3242}
+.box{border-top:1.5px solid #d6d2cb;padding-top:12px}
+table{border-collapse:collapse;width:100%}
+th{font-size:15px;font-weight:500;color:#4d5565;text-align:left;padding:0 10px 10px 0;border-bottom:1.5px solid #d6d2cb}
+td{font-size:16.5px;line-height:22px;padding:9px 10px 9px 0;border-bottom:1.5px solid #e3dfd8;vertical-align:top}
+td.n{font-family:"Space Grotesk";font-size:21px;font-weight:500;white-space:nowrap}
+td.seg{font-weight:600;font-size:19px;white-space:nowrap}
+.small{font-size:13.5px;color:#4d5565}
+.red{color:#c8372d}
+</style></head><body>
+
+<!-- ============================ SLIDE 1 · DIAGNÓSTICO ============================ -->
+<div class="s">
+<div class="eyebrow">1 · DIAGNÓSTICO</div>
+<h1>O churn subiu em 2026, puxado pelo plano mensal logo depois do reajuste</h1>
+<img src="../saidas/deck_slide1_churn_por_plano.png" style="position:absolute;left:84px;top:206px;width:780px">
+<div style="position:absolute;left:910px;top:216px;width:434px;display:grid;gap:22px">
+  <div class="kpi"><b>6,6%</b><span>de churn mensal médio em jan–set/2026, contra 5,6% em 2025</span></div>
+  <div class="kpi"><b>8,1%</b><span>em abril/2026, o pior mês: 1.154 assinaturas perdidas sobre 14.237 ativas</span></div>
+  <div class="kpi"><b>8,9% → 10,9%</b><span>churn do plano mensal de 2025 para 2026. No anual, de 2,7% para 3,3%</span></div>
+</div>
+<div style="position:absolute;left:96px;top:592px;width:1248px;display:grid;grid-template-columns:1fr 1fr;gap:40px">
+  <div class="box"><h3>A BASE</h3><p>14.753 assinantes pagando em 30/09/2026: 57,5% no plano anual e 70,2% cobrados pela App Store ou pelo Google Play.</p></div>
+  <div class="box"><h3>O QUE NÃO SABEMOS</h3><p>De jun a set/2026, 67,0% das 3.389 assinaturas que terminaram saíram pela loja, que não informa o motivo. A pesquisa de saída só existe no site (643 respostas).</p></div>
+</div>
+<div class="foot">Churn mensal = assinaturas perdidas no mês ÷ ativas no início do mês, sem as 60 contas de teste. Médias de 2025 e 2026 por mês; mensal e anual ponderados no ano. O reajuste (R$ 34,90 → R$ 39,90) foi em 01/03/2026; o cruzamento aponta o suspeito, mas não prova causa. Fonte: assinaturas.csv e pesquisa_saida.csv, notebook 57, seção 1.</div>
+</div>
+
+<!-- ============================ SLIDE 2 · SEGMENTOS ============================ -->
+<div class="s">
+<div class="eyebrow">2 · QUEM SÃO E QUEM SAI</div>
+<h1>Sem contato, os Recém-chegados são o maior risco. Metade do Esfriando já desligou a renovação</h1>
+<div style="position:absolute;left:96px;top:200px;width:1248px">
+<table>
+<tr><th style="width:18%">Segmento</th><th style="width:11%">Assinantes em 30/09</th><th style="width:37%">Quem são</th><th style="width:17%">Saída em 60 dias sem contato</th><th style="width:17%">Renovação já desligada em 30/09</th></tr>
+<tr><td class="seg">Recém-chegados</td><td class="n">2.144</td><td>Menos de 1 mês de casa, 63% no mensal, 27% chegaram por influenciador, quase sem seguidores</td><td class="n red">19,9% <span class="small">(n = 386)</span></td><td class="n">3,1%</td></tr>
+<tr><td class="seg">Esfriando</td><td class="n">2.935</td><td>Treinam 0,5 vez por semana e estão há 18 dias sem treinar; 80% no anual</td><td class="n">14,3% <span class="small">(n = 435)</span></td><td class="n red">54,1%</td></tr>
+<tr><td class="seg">Ativos ao ar livre</td><td class="n">4.693</td><td>2,7 treinos por semana, 81% ao ar livre (corrida, caminhada, pedal); 20% abriram chamado ao suporte</td><td class="n">12,6% <span class="small">(n = 1.040)</span></td><td class="n">2,8%</td></tr>
+<tr><td class="seg">Ativos em ambiente fechado</td><td class="n">4.227</td><td>2,3 treinos por semana, 14% ao ar livre; 18% buscam bem-estar mental (6% a 8% nos outros)</td><td class="n">10,3% <span class="small">(n = 952)</span></td><td class="n">4,8%</td></tr>
+<tr><td class="seg">Inativos em 90 dias</td><td class="n">754</td><td>Sem treino há 131 dias (mediana), 99,6% no anual, cerca de 15 meses de casa</td><td class="n">8,9% <span class="small">(n = 135)</span></td><td class="n">34,5%</td></tr>
+</table>
+</div>
+<div style="position:absolute;left:96px;top:616px;width:1248px;display:grid;grid-template-columns:1fr 1fr;gap:40px">
+  <div class="box"><h3>QUANDO A EMPRESA CONTATOU</h3><p>Na campanha de agosto, a saída dos Inativos contatados foi de 34,3%, contra 8,9% no grupo sem contato. Nos Recém-chegados, caiu de 19,9% para 12,8%.</p></div>
+  <div class="box"><h3>O QUE NÃO SEPARA OS GRUPOS</h3><p>Idade, sexo, região, relógio e canal de cobrança são praticamente iguais nos cinco segmentos, e por isso não servem para escolher a ação.</p></div>
+</div>
+<div class="foot">Saída = assinatura encerrada ou renovação desligada em 60 dias (31/07 → 29/09/2026), entre quem tinha a renovação ligada em 31/07. "Sem contato" = grupo controle sorteado da campanha de 10/08 (2.948 assinantes; média de 12,9%). Perfil e tamanho em 30/09. Segmentos da versão sem engajamento (notebook 54). Fonte: notebook 57, seção 2; o que não separa os grupos: notebook 56 (PR #6).</div>
+</div>
+
+<!-- ============================ SLIDE 6 · RISCOS ============================ -->
+<div class="s">
+<div class="eyebrow">6 · RISCOS E CONTINGÊNCIAS</div>
+<h1>Cinco riscos da recomendação, e o que fazemos se cada um acontecer</h1>
+<div style="position:absolute;left:96px;top:214px;width:1248px">
+<table>
+<tr><th style="width:44%">Risco</th><th style="width:56%">Contingência</th></tr>
+<tr><td><b>A definição de saída muda a conclusão.</b> Nos Inativos contatados, 34,3% cancelaram ou desligaram a renovação, contra 8,9% sem contato. Contando só quem cancelou até 29/09, foram 5,0% contra 3,7%.</td><td>Usar a mesma definição (cancelar ou desligar a renovação em 60 dias) no modelo, nos slides e na mensagem, e mostrar a outra no apêndice.</td></tr>
+<tr><td><b>A evidência vem de uma campanha só.</b> Nos Inativos, cada grupo da campanha tinha de 118 a 150 pessoas (controle: 135).</td><td>Manter um grupo controle sorteado em toda ação e só transformar a prioridade em regra depois de repetir o resultado.</td></tr>
+<tr><td><b>Os segmentos têm fronteira difusa</b> (silhueta de 0,30).</td><td>Decidir quem contatar pela nota de risco individual do modelo e usar o segmento só para escolher a mensagem.</td></tr>
+<tr><td><b>A maioria sai sem dizer por quê.</b> 67% dos fins de assinatura foram pela loja; a pesquisa de saída só cobre o site.</td><td>Agir antes, pelos sinais de uso, e no intervalo entre desligar a renovação e expirar. Perguntar o motivo dentro do app.</td></tr>
+<tr><td><b>O CRM não alcança todo mundo.</b> O WhatsApp chega a 1 em cada 10 pagantes por mês e o CS a 1 em cada 49.</td><td>Usar push e e-mail como canal padrão e reservar WhatsApp e CS para o topo da nota de risco.</td></tr>
+</table>
+</div>
+<div class="foot">Fontes: campanha por segmento, janela 31/07 → 29/09 (notebook 57, seção 2), silhueta (notebook 54), fins de assinatura e pesquisa de saída (notebook 57, seção 1), limites do CRM (enunciado do case, seção 03: 1.500 WhatsApps e 300 atendimentos por mês para 14.753 pagantes).</div>
+</div>
+</body></html>
