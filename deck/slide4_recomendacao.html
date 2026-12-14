@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- Board Deck da parte 2 · slide 4 e anexo dos três clientes (dona: Fernanda). RASCUNHO de 12/12/2026.
      Todo número vem de notebooks/60_threshold_lista.ipynb, exceto onde o rodapé indica outro notebook.
-     Os trechos marcados com a classe "falta" dependem do grupo: a escolha do caminho e os marcos (a combinar com o slide 5).
+     Caminho e marcos confirmados pelo Luca e pelo João em 14/12; o Esfriando saiu da lista no mesmo dia (notebook 60, seção 3b).
      A frase de 24/11 não foi registrada pelo grupo e não é reconstruída: o slide cita a hipótese escrita na ficha de 04/12 (decisoes.md, 12/12).
      Mesmo estilo de deck/board_slides_1_2_6.html (João); cada página tem 1440 x 810 px. -->
 <html lang="pt-BR"><head><meta charset="utf-8">
@@ -34,14 +34,14 @@ td.seg{font-weight:600;white-space:nowrap}
 <!-- ============================ SLIDE 4 · A RECOMENDAÇÃO ============================ -->
 <div class="s">
 <div class="eyebrow">4 · A RECOMENDAÇÃO</div>
-<h1><span class="falta">Agir antes, pelo modelo</span>: 1.800 contatos pagos por mês nas maiores notas, desafio por push e e-mail para 30% da base e nenhum contato com os Inativos</h1>
+<h1>Agir antes, pelo modelo: 1.800 contatos pagos por mês nas maiores notas, desafio por push e e-mail para 30% da base e nenhum contato com Inativos e Esfriando</h1>
 
 <div style="position:absolute;left:96px;top:192px;width:560px;display:grid;gap:12px">
-  <div class="box"><h3>POR QUE ESTE CAMINHO <span class="falta">(a confirmar pelo grupo)</span></h3>
+  <div class="box"><h3>POR QUE ESTE CAMINHO</h3>
   <ol>
     <li><b>Alcança toda a base.</b> Agir no cancelamento só chega aos 30% que pagam pelo site: 1.118 das 3.389 saídas de jun a set/2026.</li>
     <li><b>Acha mais saídas com o mesmo orçamento.</b> Com 1.800 contatos, o modelo pega 540 saídas; a regra "quem está há mais dias sem treinar" pega 420 (+29%).</li>
-    <li><b>Sabe em quem não tocar.</b> Na campanha de 10/08, contatar os Inativos fez a saída deles subir de 8,9% para 33% a 36%. Eles ficam fora da lista.</li>
+    <li><b>Sabe em quem não tocar.</b> Na campanha de 10/08, o contato levou a saída dos Inativos de 8,9% para 33% a 36%, e a do Esfriando de 14% para 20%. Os dois ficam fora da lista.</li>
   </ol></div>
   <div class="box"><h3>A HIPÓTESE E O CORTE: ANTES E DEPOIS</h3>
   <p>Em 24/11, o grupo não registrou a frase de precisão ou recall. A hipótese, escrita na ficha de definições em 04/12, era <b>recall nos Recém-chegados</b>: o desafio custa quase nada, e deixar sair custa a margem mais R$ 118 de CAC. Antes da aula do César, não havia corte; a referência das aulas ia de 0,20 a 0,26, e ele sugeriu 0,25. Os dados mudaram a decisão: em 30/09, 0,25 marca 2.250 pessoas, 450 além do teto do WhatsApp e do CS. <b>O corte passou a ser o tamanho da lista que a operação aguenta.</b></p></div>
@@ -50,22 +50,22 @@ td.seg{font-weight:600;white-space:nowrap}
 <div style="position:absolute;left:704px;top:196px;width:640px">
 <table>
 <tr><th style="width:30%">Nível (30/09)</th><th style="width:15%">Pessoas</th><th style="width:17%">Nota a partir de</th><th style="width:19%">Saem de fato (precisão)</th><th style="width:19%">Saídas que pega (recall)</th></tr>
-<tr><td class="seg">CS</td><td class="n">300</td><td class="n">0,475</td><td class="n red">46,3%</td><td class="n">9,5%</td></tr>
-<tr><td class="seg">CS + WhatsApp</td><td class="n">1.800</td><td class="n">0,268</td><td class="n red">29,1%</td><td class="n">35,7%</td></tr>
-<tr><td class="seg">Push e e-mail (30%)</td><td class="n">3.749</td><td class="n">0,179</td><td class="n">22,6%</td><td class="n red">53,9%</td></tr>
-<tr><td class="seg">Inativos</td><td class="n">494</td><td colspan="3">nenhum contato: o Conselho aceita o risco de deixá-los sair</td></tr>
+<tr><td class="seg">CS</td><td class="n">300</td><td class="n">0,464</td><td class="n red">45,3%</td><td class="n">9,3%</td></tr>
+<tr><td class="seg">CS + WhatsApp</td><td class="n">1.800</td><td class="n">0,248</td><td class="n red">26,1%</td><td class="n">32,0%</td></tr>
+<tr><td class="seg">Push e e-mail (30%)</td><td class="n">3.749</td><td class="n">0,157</td><td class="n">19,1%</td><td class="n red">45,6%</td></tr>
+<tr><td class="seg">Inativos e Esfriando</td><td class="n">1.840</td><td colspan="3">nenhum contato: a mensagem não segura nenhum dos dois, e o Conselho aceita o risco de deixá-los sair</td></tr>
 </table>
-<p class="small" style="margin-top:8px">Precisão e recall medidos no teste de 31/07, com notas que o modelo nunca viu. Uma lista sorteada acerta 12,6%.</p>
+<p class="small" style="margin-top:8px">Precisão e recall medidos no teste de 31/07, com notas que o modelo nunca viu. Uma lista sorteada acerta 12,6%. O recall cai sem o Esfriando, mas as saídas dele que a lista encontraria não seriam evitadas.</p>
 <div class="box" style="margin-top:14px"><h3>PRIMEIRO SEGMENTO: RECÉM-CHEGADOS</h3>
-<p>Sem contato, 19,9% saem em 60 dias, o maior risco do slide 2. Em 30/09, 390 estão no nível pago e 650 só no push e e-mail: 1.040 dos 2.077 recebem o desafio de 6 semanas. Aqui o recall pesa mais, porque o desafio custa quase nada e deixar sair custa a margem mais R$ 118 de CAC. A lista de 30% pega 65,6% das saídas deles.</p></div>
+<p>Sem contato, 19,9% saem em 60 dias, o maior risco do slide 2. Em 30/09, 517 estão no nível pago e 713 só no push e e-mail: 1.230 dos 2.077 recebem o desafio de 6 semanas. Aqui o recall pesa mais, porque o desafio custa quase nada e deixar sair custa a margem mais R$ 118 de CAC. A lista de 30% pega 74,0% das saídas deles.</p></div>
 </div>
 
 <div style="position:absolute;left:96px;top:616px;width:1248px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
-  <div class="marco"><b>Semana 2</b>Lista de 30/09 no CRM, com 10% de cada nível sorteados como grupo controle. Desafio dos Recém-chegados no ar.</div>
-  <div class="marco"><b>Semana 6</b>Nova nota com a foto de 31/10 e a lista do mês seguinte. Primeira leitura de renovação desligada: contatados × controle.</div>
-  <div class="marco"><b>Semana 10</b>Fim da janela de 60 dias (29/11): uplift medido contra o controle. Decide se escala para o Esfriando e se muda o tamanho dos níveis.</div>
+  <div class="marco"><b>Semana 2</b>Lista de 30/09 no CRM, com 10% de cada nível sorteados como grupo controle (no CS, 30 por mês: lidos somando 2 ou 3 meses). Desafio no ar.</div>
+  <div class="marco"><b>Semana 6</b>Primeira leitura: quem desligou a renovação, contatados × controle. Nova nota com a foto de 31/10 e a lista do mês seguinte.</div>
+  <div class="marco"><b>Semana 11</b>Fecha a janela de 60 dias: saída contra o controle e ROI realizado. Decide o tamanho dos níveis e abre um teste pequeno com o Esfriando.</div>
 </div>
-<div class="foot">Nível 1 = as 1.800 maiores notas fora os Inativos (teto de 1.500 WhatsApp e 300 CS por mês); nível 2 = os 30% maiores. A nota fica acima da saída real, e por isso o corte é o tamanho da lista, e a nota muda a cada mês. Fontes: notebook 60, seções 2, 3 e 5 (precisão, recall, regra simples, Inativos e notas de corte) e seção 4 (recall nos Recém-chegados); notebook 57 (saída de 19,9% sem contato e campanha por segmento); enunciado do case v1 (saídas pelo site e CAC). <span class="falta">Marcos: proposta, a combinar com o slide 5.</span></div>
+<div class="foot">Nível 1 = as 1.800 maiores notas fora Inativos e Esfriando (teto de 1.500 WhatsApp e 300 CS por mês); nível 2 = os 30% maiores. A nota fica acima da saída real, e por isso o corte é o tamanho da lista, e a nota muda a cada mês. Fontes: notebook 60, seção 2 (regra simples), seções 3 e 3b (Inativos, Esfriando, precisão e recall), seção 4 (recall nos Recém-chegados) e seção 5 (notas de corte); notebook 57 (saída de 19,9% sem contato e campanha por segmento); enunciado do case v1 (saídas pelo site e CAC). Marcos combinados com o slide 5.</div>
 </div>
 
 <!-- ============================ ANEXO · TRÊS CLIENTES ============================ -->
@@ -75,12 +75,12 @@ td.seg{font-weight:600;white-space:nowrap}
 <div style="position:absolute;left:96px;top:210px;width:1248px">
 <table>
 <tr><th style="width:13%">Cliente</th><th style="width:8%">Nota</th><th style="width:15%">Nível</th><th style="width:36%">O que o modelo vê</th><th style="width:28%">O que a Vitaliza faz</th></tr>
-<tr><td class="seg">u_8bd9b831</td><td class="n red">0,328</td><td>CS + WhatsApp</td><td>Mensal, 1,1 mês de casa, 4 treinos em 30 dias e 9 dias sem treinar; objetivo de performance</td><td>WhatsApp e desafio de 6 semanas por push e e-mail. <span class="falta">Mensagem do app: slide 5.</span></td></tr>
+<tr><td class="seg">u_8bd9b831</td><td class="n red">0,328</td><td>CS + WhatsApp</td><td>Mensal, 1,1 mês de casa, 4 treinos em 30 dias e 9 dias sem treinar; objetivo de performance</td><td>WhatsApp e desafio de 6 semanas por push e e-mail. Mensagem do app no slide 5.</td></tr>
 <tr><td class="seg">u_0f1e4105</td><td class="n">0,223</td><td>Push e e-mail</td><td>Mensal, 1,9 mês de casa, 14 treinos em 30 dias e 4 dias sem treinar; objetivo de companhia</td><td>Desafio de 6 semanas por push e e-mail</td></tr>
 <tr><td class="seg">u_ee00e040</td><td class="n">0,124</td><td>Fora do corte</td><td>Anual, 1,6 mês de casa, 10 treinos em 30 dias e 2 dias sem treinar; objetivo de saúde</td><td>Nenhum contato agora; nova nota no mês seguinte</td></tr>
 </table>
 <p class="small" style="margin-top:12px">Nenhum dos três anunciou evento no feed, postou conquista ou escreveu data no cadastro, os sinais que mais pesam no modelo. A nota vem do comportamento e do contrato.</p>
 </div>
-<div class="foot">Regra de escolha, escrita antes de olhar os casos: entre os Recém-chegados pontuados em 30/09, a pessoa do meio (mediana da nota) de cada faixa: 390 no nível pago, 650 só no push e e-mail e 1.037 fora do corte. Os clientes são identificados pelo user_id do data room. Fonte: notebook 60, seção 6 (saidas/limiar_tres_clientes.csv).</div>
+<div class="foot">Regra de escolha, escrita antes de olhar os casos: entre os Recém-chegados pontuados em 30/09, a pessoa do meio (mediana da nota) de cada faixa, aplicada em 12/12. Sem o Esfriando, as faixas passaram a 517 no nível pago, 713 só no push e e-mail e 847 fora do corte; os três continuam no mesmo nível e foram mantidos. Os clientes são identificados pelo user_id do data room. Fonte: notebook 60, seção 6 (saidas/limiar_tres_clientes.csv).</div>
 </div>
 </body></html>
