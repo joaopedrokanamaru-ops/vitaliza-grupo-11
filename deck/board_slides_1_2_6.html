@@ -23,6 +23,9 @@ table{border-collapse:collapse;width:100%}
 th{font-size:15px;font-weight:500;color:#4d5565;text-align:left;padding:0 10px 10px 0;border-bottom:1.5px solid #d6d2cb}
 td{font-size:16.5px;line-height:22px;padding:9px 10px 9px 0;border-bottom:1.5px solid #e3dfd8;vertical-align:top}
 td.n{font-family:"Space Grotesk";font-size:21px;font-weight:500;white-space:nowrap}
+table.riscos td{font-size:15.5px;line-height:21px}
+table.riscos td.n{font-size:19px;line-height:24px;white-space:normal}
+table.riscos td.n .small{display:block;margin-top:4px;font-family:"Inter",sans-serif;font-size:13px;line-height:17px}
 td.seg{font-weight:600;font-size:19px;white-space:nowrap}
 .small{font-size:13.5px;color:#4d5565}
 .red{color:#c8372d}
@@ -69,19 +72,16 @@ td.seg{font-weight:600;font-size:19px;white-space:nowrap}
 <!-- ============================ SLIDE 6 · RISCOS ============================ -->
 <div class="s">
 <div class="eyebrow">6 · RISCOS E CONTINGÊNCIAS</div>
-<h1>Sete riscos da recomendação, e o que fazemos se cada um acontecer</h1>
-<div style="position:absolute;left:96px;top:158px;width:1248px">
-<table>
-<tr><th style="width:44%">Risco</th><th style="width:56%">Contingência</th></tr>
-<tr><td><b>A definição de saída muda a conclusão.</b> Nos Inativos contatados, 34,3% cancelaram ou desligaram a renovação, contra 8,9% sem contato. Contando só quem cancelou até 29/09, foram 5,0% contra 3,7%.</td><td>Usar a mesma definição (cancelar ou desligar a renovação em 60 dias) no modelo, nos slides e na mensagem, e mostrar a outra no apêndice.</td></tr>
-<tr><td><b>Contatar quem não devia.</b> Na campanha de agosto, as três mensagens aumentaram a saída dos Inativos: de 8,9% sem contato para 33% a 36%.</td><td>Deixar os Inativos fora da lista de contato.</td></tr>
-<tr><td><b>O modelo envelhecer.</b> Ele aprendeu em meses com mais saída e dá notas altas demais: média de 17,2% no teste, contra 12,6% de saída real.</td><td>Refazer a lista todo mês, sempre com o mesmo tamanho, e medir contra o grupo controle.</td></tr>
-<tr><td><b>A evidência vem de uma campanha só.</b> Nos Inativos, cada grupo da campanha tinha de 118 a 150 pessoas (controle: 135).</td><td>Manter um grupo controle sorteado em toda ação e só transformar a prioridade em regra depois de repetir o resultado.</td></tr>
-<tr><td><b>Os segmentos têm fronteira difusa</b> (silhueta de 0,30).</td><td>Decidir quem contatar pela nota de risco individual do modelo e usar o segmento só para escolher a mensagem.</td></tr>
-<tr><td><b>A maioria sai sem dizer por quê.</b> 67% dos fins de assinatura foram pela loja; a pesquisa de saída só cobre o site.</td><td>Agir antes, pelos sinais de uso, e no intervalo entre desligar a renovação e expirar. Perguntar o motivo dentro do app.</td></tr>
-<tr><td><b>O CRM não alcança todo mundo.</b> O WhatsApp chega a 1 em cada 10 pagantes por mês e o CS a 1 em cada 49.</td><td>Usar push e e-mail como canal padrão e reservar WhatsApp e CS para o topo da nota de risco.</td></tr>
+<h1>Quatro riscos da recomendação, quanto cada um custa por mês e o que fazemos se acontecer</h1>
+<div style="position:absolute;left:96px;top:200px;width:1248px">
+<table class="riscos">
+<tr><th style="width:31%">Risco</th><th style="width:15%">Impacto por mês</th><th style="width:27%">Sinal de alerta</th><th style="width:27%">Plano B</th></tr>
+<tr><td><b>Contatar quem não devia.</b> Na campanha de agosto, as três mensagens subiram a saída dos Inativos de 8,9% para 33% a 36%, e desafio e conteúdo subiram a do Esfriando de 14,2% para 20,4%.</td><td class="n">até R$&nbsp;24,7&nbsp;mil<br><span class="small">Inativos R$ 14,9 mil, Esfriando R$ 9,8 mil</span></td><td>Inativo ou Esfriando na lista que sobe para o CRM; renovação desligada acima do controle na semana 6.</td><td>Tirar os dois por regra depois da nota e conferir cada lista antes de subir. O Esfriando só volta com um teste pequeno, depois da semana 11.</td></tr>
+<tr><td><b>A evidência vem de uma campanha só.</b> O contato reduziu a saída em 27% na campanha de agosto, mas o intervalo de 95% vai de 12% a 40%.</td><td class="n">R$&nbsp;14,1&nbsp;mil<br><span class="small">se o efeito for de 12%</span></td><td>Na semana 11, contatados e controle com diferença menor que 12% da saída.</td><td>Manter 10% de controle em cada nível. Push e e-mail continuam (custam R$ 53 por mês e se pagam até no pior caso); WhatsApp e CS esperam a medida.</td></tr>
+<tr><td><b>O modelo envelhecer.</b> Ele aprendeu em meses com mais saída: nota média de 17,4% no teste, contra 12,6% de saída real.</td><td class="n">R$&nbsp;3,7 a 11,7&nbsp;mil<br><span class="small">lista igual à regra simples ou ao sorteio</span></td><td>Saída do controle do nível 1 (CS e WhatsApp) caindo de cerca de 30% para perto de 23%, o que a regra simples acha.</td><td>Refazer a nota todo mês com a foto mais recente e a lista do mesmo tamanho; voltar à regra simples enquanto o modelo é refeito.</td></tr>
+<tr><td><b>CS e WhatsApp não segurarem ninguém além do push.</b> O efeito extra desses canais nunca foi medido; no cenário base ele é zero.</td><td class="n">R$&nbsp;5,4&nbsp;mil<br><span class="small">gastos sem retorno (CS R$ 4,9 mil)</span></td><td>Na semana 11, saída dos contatados por CS e WhatsApp igual à do controle do nível.</td><td>Reduzir o CS a um teste menor. Para se pagar, ele precisa segurar 41 pessoas a mais por mês.</td></tr>
 </table>
 </div>
-<div class="foot">Fontes: campanha por segmento, janela 31/07 → 29/09 (notebook 57, seções 2 e 2b), notas do modelo (notebook 59), silhueta (notebook 54), fins de assinatura e pesquisa de saída (notebook 57, seção 1), limites do CRM (enunciado do case, seção 03: 1.500 WhatsApps e 300 atendimentos por mês para 14.753 pagantes).</div>
+<div class="foot">Impacto = saídas a mais ou retidos a menos × R$ 118,88 por pessoa retida (margem de R$ 29,72 × 4 meses, cenário base do ROI, slide 5). Fontes: planilha do ROI (abas Premissas, ROI e Riscos em R$); campanha por segmento (notebook 57, seção 2b, e notebook 60, seção 3b); nota média e listas do modelo (notebooks 59 e 60). Os riscos da definição de saída, dos segmentos difusos e da saída sem motivo vão para o apêndice.</div>
 </div>
 </body></html>
