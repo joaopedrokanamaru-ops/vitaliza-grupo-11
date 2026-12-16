@@ -18,6 +18,7 @@ h1{position:absolute;left:96px;top:86px;width:1250px;font-family:"Space Grotesk"
 .kpi span{font-size:16px;line-height:22px;color:#2b3242}
 .box h3{font-size:15px;letter-spacing:2.2px;color:#c8372d;font-weight:600;margin-bottom:6px}
 .box p{font-size:16.5px;line-height:23.5px;color:#2b3242}
+.mudou .box p{font-size:15.5px;line-height:21.5px}
 .box{border-top:1.5px solid #d6d2cb;padding-top:12px}
 table{border-collapse:collapse;width:100%}
 th{font-size:15px;font-weight:500;color:#4d5565;text-align:left;padding:0 10px 10px 0;border-bottom:1.5px solid #d6d2cb}
@@ -26,6 +27,7 @@ td.n{font-family:"Space Grotesk";font-size:21px;font-weight:500;white-space:nowr
 table.riscos td{font-size:15.5px;line-height:21px}
 table.riscos td.n{font-size:19px;line-height:24px;white-space:normal}
 table.riscos td.n .small{display:block;margin-top:4px;font-family:"Inter",sans-serif;font-size:13px;line-height:17px}
+td.seg .tag{display:block;font-weight:400;font-size:12.5px;line-height:16px;color:#4d5565;white-space:normal;margin-top:3px}
 td.seg{font-weight:600;font-size:19px;white-space:nowrap}
 .small{font-size:13.5px;color:#4d5565}
 .red{color:#c8372d}
@@ -55,18 +57,18 @@ td.seg{font-weight:600;font-size:19px;white-space:nowrap}
 <div style="position:absolute;left:96px;top:200px;width:1248px">
 <table>
 <tr><th style="width:18%">Segmento</th><th style="width:11%">Assinantes em 30/09</th><th style="width:37%">Quem são</th><th style="width:17%">Saída em 60 dias sem contato</th><th style="width:17%">Renovação já desligada em 30/09</th></tr>
-<tr><td class="seg">Recém-chegados</td><td class="n">2.144</td><td>Menos de 1 mês de casa, 63% no mensal, 27% chegaram por influenciador, quase sem seguidores</td><td class="n red">19,9% <span class="small">(n = 386)</span></td><td class="n">3,1%</td></tr>
-<tr><td class="seg">Esfriando</td><td class="n">2.935</td><td>Treinam 0,5 vez por semana e estão há 18 dias sem treinar; 80% no anual</td><td class="n">14,3% <span class="small">(n = 435)</span></td><td class="n red">54,1%</td></tr>
-<tr><td class="seg">Ativos ao ar livre</td><td class="n">4.693</td><td>2,7 treinos por semana, 81% ao ar livre (corrida, caminhada, pedal); 20% abriram chamado ao suporte</td><td class="n">12,6% <span class="small">(n = 1.040)</span></td><td class="n">2,8%</td></tr>
-<tr><td class="seg">Ativos em ambiente fechado</td><td class="n">4.227</td><td>2,3 treinos por semana, 14% ao ar livre; 18% buscam bem-estar mental (6% a 8% nos outros)</td><td class="n">10,3% <span class="small">(n = 952)</span></td><td class="n">4,8%</td></tr>
-<tr><td class="seg">Inativos em 90 dias</td><td class="n">754</td><td>Sem treino há 131 dias (mediana), 99,6% no anual, cerca de 15 meses de casa</td><td class="n">8,9% <span class="small">(n = 135)</span></td><td class="n">34,5%</td></tr>
+<tr><td class="seg">Recém-chegados<span class="tag">Artefato 1: priorizar · agora: na lista pela nota</span></td><td class="n">2.144</td><td>Menos de 1 mês de casa, 63% no mensal, 27% chegaram por influenciador, quase sem seguidores</td><td class="n red">19,9% <span class="small">(n = 386)</span></td><td class="n">3,1%</td></tr>
+<tr><td class="seg">Esfriando<span class="tag">Artefato 1: monitorar · agora: não contatar</span></td><td class="n">2.935</td><td>Treinam 0,5 vez por semana e estão há 18 dias sem treinar; 80% no anual</td><td class="n">14,3% <span class="small">(n = 435)</span></td><td class="n red">54,1%</td></tr>
+<tr><td class="seg">Ativos ao ar livre<span class="tag">Artefato 1: proteger o mensal · agora: na lista pela nota</span></td><td class="n">4.693</td><td>2,7 treinos por semana, 81% ao ar livre (corrida, caminhada, pedal); 20% abriram chamado ao suporte</td><td class="n">12,6% <span class="small">(n = 1.040)</span></td><td class="n">2,8%</td></tr>
+<tr><td class="seg">Ativos em ambiente fechado<span class="tag">Artefato 1: proteger · agora: na lista pela nota</span></td><td class="n">4.227</td><td>2,3 treinos por semana, 14% ao ar livre; 18% buscam bem-estar mental (6% a 8% nos outros)</td><td class="n">10,3% <span class="small">(n = 952)</span></td><td class="n">4,8%</td></tr>
+<tr><td class="seg">Inativos em 90 dias<span class="tag">Artefato 1 e agora: não contatar</span></td><td class="n">754</td><td>Sem treino há 131 dias (mediana), 99,6% no anual, cerca de 15 meses de casa</td><td class="n">8,9% <span class="small">(n = 135)</span></td><td class="n">34,5%</td></tr>
 </table>
 </div>
-<div style="position:absolute;left:96px;top:616px;width:1248px;display:grid;grid-template-columns:1fr 1fr;gap:40px">
-  <div class="box"><h3>QUANDO A EMPRESA CONTATOU</h3><p>Na campanha de agosto, a saída dos Inativos contatados foi de 34,3%, contra 8,9% no grupo sem contato. Nos Recém-chegados, caiu de 19,9% para 12,8%.</p></div>
-  <div class="box"><h3>O QUE NÃO SEPARA OS GRUPOS</h3><p>Idade, sexo, região, relógio e canal de cobrança são praticamente iguais nos cinco segmentos, e por isso não servem para escolher a ação.</p></div>
+<div style="position:absolute;left:96px;top:588px;width:1248px;display:grid;grid-template-columns:1.6fr 1fr;gap:40px" class="mudou">
+  <div class="box"><h3>O QUE MUDOU DESDE O ARTEFATO 1</h3><p>O Esfriando saiu da lista: com a régua nova, desafio e conteúdo subiram a saída dele de 14% para 20%. Quem recebe contato agora sai da nota do modelo, e o segmento escolhe a mensagem. Sem o engajamento no k-means, 821 de 13.999 trocaram de segmento.</p></div>
+  <div class="box"><h3>O QUE NÃO SEPARA OS GRUPOS</h3><p>Idade, sexo, região, relógio e canal de cobrança são praticamente iguais nos cinco segmentos e não servem para escolher a ação.</p></div>
 </div>
-<div class="foot">Saída = assinatura encerrada ou renovação desligada em 60 dias (31/07 → 29/09/2026), entre quem tinha a renovação ligada em 31/07. "Sem contato" = grupo controle sorteado da campanha de 10/08 (2.948 assinantes; média de 12,9%). Perfil e tamanho em 30/09. Segmentos da versão sem engajamento (notebook 54). Fonte: notebook 57, seção 2; o que não separa os grupos: notebook 56 (PR #6).</div>
+<div class="foot">Saída = assinatura encerrada ou renovação desligada em 60 dias (31/07 → 29/09/2026), entre quem tinha a renovação ligada em 31/07. "Sem contato" = grupo controle sorteado da campanha de 10/08 (2.948 assinantes; média de 12,9%). Perfil e tamanho em 30/09, segmentos sem engajamento (notebook 54). Fontes: notebook 57, seções 2 e 2b; o que não separa os grupos: notebook 56; mudanças: notebook 54 e Customer Segmentation Report da parte 1.</div>
 </div>
 
 <!-- ============================ SLIDE 6 · RISCOS ============================ -->
@@ -76,9 +78,9 @@ td.seg{font-weight:600;font-size:19px;white-space:nowrap}
 <div style="position:absolute;left:96px;top:200px;width:1248px">
 <table class="riscos">
 <tr><th style="width:31%">Risco</th><th style="width:15%">Impacto por mês</th><th style="width:27%">Sinal de alerta</th><th style="width:27%">Plano B</th></tr>
-<tr><td><b>Contatar quem não devia.</b> Na campanha de agosto, as três mensagens subiram a saída dos Inativos de 8,9% para 33% a 36%, e desafio e conteúdo subiram a do Esfriando de 14,2% para 20,4%.</td><td class="n">até R$&nbsp;24,7&nbsp;mil<br><span class="small">Inativos R$ 14,9 mil, Esfriando R$ 9,8 mil</span></td><td>Inativo ou Esfriando na lista que sobe para o CRM; renovação desligada acima do controle na semana 6.</td><td>Tirar os dois por regra depois da nota e conferir cada lista antes de subir. O Esfriando só volta com um teste pequeno, depois da semana 11.</td></tr>
+<tr><td><b>Contatar quem não devia.</b> Na campanha de agosto, as três mensagens subiram a saída dos Inativos de 8,9% para 33% a 36%, e desafio e conteúdo subiram a do Esfriando de 14,3% para 20,4%.</td><td class="n">até R$&nbsp;24,7&nbsp;mil<br><span class="small">Inativos R$ 14,9 mil, Esfriando R$ 9,8 mil</span></td><td>Inativo ou Esfriando na lista que sobe para o CRM; renovação desligada acima do controle na semana 6.</td><td>Tirar os dois por regra depois da nota e conferir cada lista antes de subir. O Esfriando só volta com um teste pequeno, depois da semana 11.</td></tr>
 <tr><td><b>A evidência vem de uma campanha só.</b> O contato reduziu a saída em 27% na campanha de agosto, mas o intervalo de 95% vai de 12% a 40%.</td><td class="n">R$&nbsp;14,1&nbsp;mil<br><span class="small">se o efeito for de 12%</span></td><td>Na semana 11, contatados e controle com diferença menor que 12% da saída.</td><td>Manter 10% de controle em cada nível. Push e e-mail continuam (custam R$ 53 por mês e se pagam até no pior caso); WhatsApp e CS esperam a medida.</td></tr>
-<tr><td><b>O modelo envelhecer.</b> Ele aprendeu em meses com mais saída: nota média de 17,4% no teste, contra 12,6% de saída real.</td><td class="n">R$&nbsp;3,7 a 11,7&nbsp;mil<br><span class="small">lista igual à regra simples ou ao sorteio</span></td><td>Saída do controle do nível 1 (CS e WhatsApp) caindo de cerca de 30% para perto de 23%, o que a regra simples acha.</td><td>Refazer a nota todo mês com a foto mais recente e a lista do mesmo tamanho; voltar à regra simples enquanto o modelo é refeito.</td></tr>
+<tr><td><b>O modelo envelhecer.</b> Ele aprendeu em meses com mais saída: nota média de 17,4% no teste, contra 12,6% de saída real.</td><td class="n">R$&nbsp;3,7 a 11,7&nbsp;mil<br><span class="small">lista igual à regra simples ou ao sorteio</span></td><td>Na leitura de cada mês, a saída do controle do nível 1 (CS e WhatsApp) caindo dos 31% do teste em direção aos 12,6% da base.</td><td>Refazer a nota todo mês com a foto mais recente e a lista do mesmo tamanho; voltar à regra simples enquanto o modelo é refeito.</td></tr>
 <tr><td><b>CS e WhatsApp não segurarem ninguém além do push.</b> O efeito extra desses canais nunca foi medido; no cenário base ele é zero.</td><td class="n">R$&nbsp;5,4&nbsp;mil<br><span class="small">gastos sem retorno (CS R$ 4,9 mil)</span></td><td>Na semana 11, saída dos contatados por CS e WhatsApp igual à do controle do nível.</td><td>Reduzir o CS a um teste menor. Para se pagar, ele precisa segurar 41 pessoas a mais por mês.</td></tr>
 </table>
 </div>
