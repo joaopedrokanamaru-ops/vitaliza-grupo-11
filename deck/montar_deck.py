@@ -2,7 +2,8 @@
 
 Cada dono mantém o próprio HTML (slides 1, 2 e 6: João; 3 e 5: Luca; 4: Fernanda).
 O script imprime cada HTML com o Chrome headless, pega as páginas certas e junta na ordem
-do deck. Se um slide ainda não está no repositório, entra uma página "FALTA" no lugar.
+do deck. Se só a imagem PNG do slide está no repositório, a imagem entra como página.
+Se não há nem HTML nem imagem, entra uma página "FALTA" no lugar.
 
 Rodar da raiz do repositório:
     python deck/montar_deck.py
@@ -61,14 +62,32 @@ def pagina_falta(nome: str, destino: Path) -> None:
     imprimir(html, destino)
 
 
+def pagina_imagem(png: Path, destino: Path) -> None:
+    """Plano B: quando só a imagem do slide está no repositório, a imagem vira a página."""
+    html = destino.with_suffix(".html")
+    html.write_text(
+        "<!doctype html><meta charset='utf-8'><style>@page{size:1440px 810px;margin:0}"
+        "body{margin:0}img{display:block;width:1440px;height:810px}</style>"
+        f"<img src='{png.as_uri()}'>", encoding="utf-8")
+    imprimir(html, destino)
+
+
 def main() -> int:
     escritor = PdfWriter()
     faltando = []
+    imagens = []
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         cache = {}
         for nome, arquivo, pagina in ORDEM:
             html = DECK / arquivo
+            png = next((p for p in (DECK / f"{arquivo}.png", html.with_suffix(".png")) if p.exists()), None)
+            if not html.exists() and png is not None:
+                imagens.append(f"{nome} ({png.name})")
+                pdf = tmp / f"imagem_{len(imagens)}.pdf"
+                pagina_imagem(png, pdf)
+                escritor.add_page(PdfReader(pdf).pages[0])
+                continue
             if not html.exists():
                 faltando.append(f"{nome} ({arquivo})")
                 pdf = tmp / f"falta_{len(faltando)}.pdf"
@@ -96,6 +115,8 @@ def main() -> int:
     print(f"{SAIDA.relative_to(RAIZ)}: {len(leitor.pages)} páginas")
     for item in faltando:
         print(f"  FALTA: {item}")
+    for item in imagens:
+        print(f"  SÓ A IMAGEM (sem o HTML, o texto não é conferido): {item}")
 
     problemas = 0
     for i, p in enumerate(leitor.pages, start=1):
