@@ -51,7 +51,10 @@ depois do corte não há dado. Limitações e ressalvas estão no fim do noteboo
 - `dados/brutos/`: arquivos originais do data room (somente leitura, fora do Git).
 - `dados/processados/`: tabelas intermediárias geradas pelo grupo (fora do Git).
 - `notebooks/`: notebooks Jupyter de análise, numerados na ordem de execução.
-- `src/`: código Python reutilizável (`engajamento.py`: níveis de engajamento).
+- `src/`: código Python reutilizável (`engajamento.py`: níveis de engajamento; `nota_risco.py`, `regras_mensagem.py` e
+  `mensagem_ia.py`: o aplicativo).
+- `app/`: aplicativo da parte 2 (tela, API e arquivos que ele usa).
+- `testes/`: testes automáticos do aplicativo.
 - `saidas/`: resultados (tabelas e gráficos).
 - `deck/`: fonte dos slides (HTML; o PDF sai pelo Chrome com "imprimir em PDF").
 - `docs/atas/`: decisões do grupo, com data e quem combinou o quê.
@@ -69,3 +72,41 @@ bibliotecas de `requirements.txt` e roda os notebooks na ordem dos números, com
 `dados/processados/pagamentos_limpo.parquet`, que só o 13 grava, então rode o 13 antes do 11. A sequência
 01 a 10, 12, 13, 11, 14 a 51 foi rodada do zero em 05/12/2026 e reproduz os perfis e a saída histórica
 publicados. O notebook 00 lê só os arquivos de `saidas/`, que estão no repositório, e roda sem o data room.
+
+## Como rodar o aplicativo
+O aplicativo calcula a nota de risco de um assinante na hora, decide por regra se ele recebe contato e mostra a
+mensagem escrita pela IA, com as checagens e o custo. Ele não envia nada a ninguém.
+
+**1. Instalar (uma vez).** Precisa do Python 3.11 ou mais novo. Na pasta do projeto:
+
+| | Windows (PowerShell) | Mac |
+|---|---|---|
+| Criar o ambiente | `python -m venv .venv` | `python3 -m venv .venv` |
+| Ativar | `.venv\Scripts\Activate.ps1` | `source .venv/bin/activate` |
+| Instalar | `pip install -r app/requirements.txt` | `pip install -r app/requirements.txt` |
+
+**2. Conferir os arquivos.** A pasta `app/dados/` precisa ter `modelo_final_30set.joblib.xz` (o modelo) e
+`base_app_30set.parquet` (os assinantes). Quem tem `dados/processados/` completo pode gerar os dois com
+`python app/preparar_dados.py`.
+
+**3. Abrir a tela.** `python -m streamlit run app/app.py`, em http://127.0.0.1:8501. Os exemplos da barra lateral
+cobrem cada caso: WhatsApp, push e e-mail, atendimento (CS), risco baixo, Inativo, Esfriando e grupo controle. A tela segue de cima para baixo: quem é a pessoa, o risco, se recebe contato e por quê, a mensagem e a conferência; o que é técnico fica nas partes "Por dentro" e "Detalhes técnicos".
+
+**4. Ligar a IA (opcional).** Sem chave, a tela mostra mensagens de exemplo. Para gerar na hora, crie um arquivo
+`.env` na pasta do projeto com a linha `GEMINI_API_KEY=` seguida da sua chave, criada em https://aistudio.google.com/apikey. O `.env`
+fica fora do Git. No nível gratuito não há cobrança, mas há limite de uso, e o Google pode usar os textos enviados para
+melhorar os produtos dele; por isso, só vão dados do case, sem nome nem código. O custo na tela é o do nível pago. O modelo padrão é o Gemini 3.5 Flash-Lite; os outros dois ficam na barra lateral. Quando uma mensagem não passa nas checagens, o app pede outra uma vez.
+
+**5. Abrir a API (opcional).** `python -m uvicorn app.api:api --port 8000`, com teste no navegador em
+http://127.0.0.1:8000/docs. `POST /prever` recebe as 29 variáveis e devolve a probabilidade e a faixa de risco;
+`GET /saude` diz se o modelo abriu. A tela e a API usam a mesma função.
+
+**6. Rodar os testes.** `python -m pytest testes`. Nenhum teste chama a IA.
+
+| Arquivo | O que faz |
+|---|---|
+| `src/nota_risco.py` | Abre o modelo do notebook 59, prepara as variáveis e calcula a nota |
+| `src/regras_mensagem.py` | Lista, níveis, grupo controle, canal, oferta, o que a IA pode saber e as checagens. Sem IA |
+| `src/mensagem_ia.py` | Instruções da IA, chamada ao Gemini e custo |
+| `app/app.py` e `app/api.py` | Tela e API |
+| `app/gerar_20_mensagens.py` | Rodada de 20 mensagens para leitura humana. Só chama a IA com `--confirmo` |
