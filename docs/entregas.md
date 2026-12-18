@@ -34,7 +34,7 @@ vêm do `notebooks/53_graficos_relatorio_negocios.ipynb`.
 - Esfriando: monitorar e testar outra abordagem, separando quem tem a renovação ligada de quem já desligou.
 - Ativos ao ar livre e Ativos em ambiente fechado: proteger, com desafio por push e e-mail, sem cupom.
 
-**Avaliação:** feedback do Prof. Fabio (Negócios) recebido; o de Tecnologia ainda não chegou. Pontos do feedback
+**Avaliação:** feedback do Prof. Fabio (Negócios) recebido; o de Tecnologia (Prof. Cesar) chegou em 05/12/2026, com nota 7,0, e está em `docs/feedback_tecnologia_parte1.md`, no branch `feedback-tecnologia-parte1`. Pontos do feedback
 de Negócios: levar a base para a sequência de decisão nos 6 slides do Board Deck; usar as mesmas definições em
 modelo, segmento prioritário, ação e mensagem do app; deixar cada número rastreável à fonte; usar só o case v1;
 o ROI fica para a entrega final.
