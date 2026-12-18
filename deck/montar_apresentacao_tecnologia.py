@@ -49,7 +49,7 @@ VP = int(m1800.saidas)                      # na lista e saiu
 FP = 1800 - VP                              # na lista e não saiu
 FN = TESTE_SAIDAS - VP                      # fora da lista e saiu
 VN = TESTE_CONTAS - 1800 - FN               # fora da lista e não saiu
-assert (VP, int(r1800.saidas)) == (470, 259), "o slide 4 cita 470 contra 259"
+assert (VP, int(r1800.saidas), int(s1800.saidas)) == (470, 259, 192), "o slide 4 cita 470 contra 259"
 assert round(m300.precisao, 3) == 0.453 and round(m300.recall, 3) == 0.093
 assert round(m1800.precisao, 3) == 0.261 and round(m1800.recall, 3) == 0.320
 
@@ -203,7 +203,7 @@ p1 = f"""
       <div class="c"><b>{br(FN)}</b>{br(FN / TESTE_SAIDAS * 100)}% das saídas escapam</div>
       <div class="c"><b>{br(VN)}</b>ficaram sem contato</div>
     </div>
-    <p class="small" style="margin-top:7px">Ao acaso, {br(TAXA_TESTE * 100, 1)}% saem. A lista acerta {br(m1800.precisao / TAXA_TESTE, 1)} vezes isso.</p>
+    <p class="small" style="margin-top:7px">Uma lista sorteada, também sem Inativos e Esfriando, acerta {br(s1800.precisao * 100, 1)}%; a do modelo acerta {br(m1800.precisao / s1800.precisao, 1)} vezes isso. Na base toda, {br(TAXA_TESTE * 100, 1)}% saem.</p>
   </div>
   <div class="box" style="margin-top:16px"><h3>O CORTE: PRECISÃO NO CARO, RECALL NO BARATO</h3>
     <table>
@@ -278,7 +278,7 @@ p3 = f"""
   <div class="box"><h3>A REVISÃO HUMANA MUDOU A REGRA</h3>
     <p>Rodada 1: 17 de 20 passaram nas checagens; 16 foram aprovadas na leitura, que criou uma regra: não dizer à pessoa quantas vezes nem onde ela treina. Rodada 2: <b>20 de 20</b> passaram de primeira e foram aprovadas.</p></div>
   <div class="box"><h3>CUSTO</h3>
-    <p>Cerca de {br(TOK_IN, 0)} tokens de entrada e {br(TOK_OUT, 0)} de saída por mensagem: US$ {br(CUSTO_MSG, 4)}. As {br(MSG_MES)} mensagens de um mês custam cerca de <b>US$ {br(CUSTO_MES, 2)}</b> no nível pago. O grupo usou o gratuito.</p></div>
+    <p>Cerca de {br(TOK_IN, 0)} tokens de entrada e {br(TOK_OUT, 0)} de saída por mensagem: US$ {br(CUSTO_MSG, 4)}. As {br(MSG_MES)} mensagens de um mês custam cerca de <b>US$ {br(CUSTO_MES, 2)}</b> no nível pago (o grupo usou o gratuito). O ROI do Board Deck usa US$ 7,27, da primeira rodada, o valor mais conservador.</p></div>
   <div class="box"><h3>COMO RODAR</h3>
     <p>Do repositório, sem publicar nada: <span style="font-family:monospace;font-size:13px">streamlit run app/app.py</span>. A nota também sai por API (FastAPI) e há 83 testes automáticos, nenhum chamando a IA. Passo a passo no README.</p></div>
 </div>
