@@ -68,42 +68,47 @@ code{font-size:8.3pt}
 
 <h2 class="pessoa">Luca</h2>
 
-<div class="d"><div><div class="tool">Claude</div><div class="verb"><span class="falta">[manteve, mudou ou descartou]</span></div></div><div>
-<h3>Estudar as aulas: resumos a partir dos slides e das gravações</h3>
-<dl><dt>A IA propôs</dt><dd><span class="falta">[trecho do Luca]</span></dd>
-<dt>O que fizemos</dt><dd><span class="falta">[o que manteve ou mudou, e por quê]</span></dd></dl></div></div>
+<div class="d"><div><div class="tool">Claude</div><div class="verb">Mudou</div></div><div>
+<h3>Estudar as aulas: guias a partir dos slides e das gravações</h3>
+<dl><dt>A IA propôs</dt><dd>Guias de estudo das aulas 1 a 7, a partir dos PDFs e da gravação de 17/11, e uma explicação da planilha passo a passo ("o ponto de equilíbrio é o número mais importante para o slide 5").</dd>
+<dt>O que fizemos</dt><dd>Mantive a estrutura e mudei o nível: pedi explicações para iniciante, com os números do case, porque eu estava começando do zero no projeto.</dd></dl></div></div>
 
-<div class="d"><div><div class="tool">Claude</div><div class="verb"><span class="falta">[manteve, mudou ou descartou]</span></div></div><div>
-<h3>Aprender o fluxo do GitHub e conferir os números dos PRs antes de aprovar</h3>
-<dl><dt>A IA propôs</dt><dd><span class="falta">[trecho do Luca]</span></dd>
-<dt>O que fizemos</dt><dd><span class="falta">[o que manteve ou mudou, e por quê]</span></dd></dl></div></div>
+<div class="d"><div><div class="tool">Claude</div><div class="verb">Manteve</div></div><div>
+<h3>Aprender o fluxo do GitHub e revisar os PRs</h3>
+<dl><dt>A IA propôs</dt><dd>O passo a passo de branch, PR, revisão e merge, e comentários de revisão prontos, como no #14: "ficar com 4 riscos, cada um com R$, sinal de alerta e plano B".</dd>
+<dt>O que fizemos</dt><dd>Usei os comentários. Quando troquei a base do #5 por engano, segui a orientação de não fazer o merge e voltei a base para a main.</dd></dl></div></div>
 
 <div class="d"><div><div class="tool">Claude</div><div class="verb">Mudou</div></div><div>
 <h3>Rascunhar as regras da mensagem (v1 a v4)</h3>
-<dl><dt>A IA propôs</dt><dd>Rascunhos a partir da ata, dos notebooks e das revisões da Fernanda. <span class="falta">[trecho de uma versão]</span></dd>
-<dt>O que fizemos</dt><dd>Quatro versões, cada uma com as revisões do grupo: definição de saída igual à do slide 2, desconto só em reais, Esfriando fora da lista, sem nome no prompt e a nota de risco nunca no texto.</dd></dl></div></div>
+<dl><dt>A IA propôs</dt><dd>Rascunhos a partir da ata, dos notebooks e das revisões da Fernanda. Trecho da v3: "Oi, Ana! Montamos um desafio de 6 semanas de corrida no seu ritmo. Começa segunda: é só abrir o app e tocar em Desafios. Bora?"</dd>
+<dt>O que fizemos</dt><dd>Na v4, troquei por "Oi!" e tirei o "Começa segunda": a base não tem campo de nome (revisão da Fernanda), o desafio não tem data real de início e as regras proíbem prometer prazo que não existe. Cada versão entrou com as revisões do grupo: saída definida como no slide 2, desconto só em reais, Esfriando fora da lista e a nota de risco nunca no texto.</dd></dl></div></div>
 
-<div class="d"><div><div class="tool">Claude</div><div class="verb">Manteve, depois de conferir</div></div><div>
-<h3>Montar a planilha do ROI e os slides 3 e 5</h3>
-<dl><dt>A IA propôs</dt><dd>A planilha com fórmulas abertas e os slides em HTML, a partir da planilha e do notebook 57. <span class="falta">[trecho]</span></dd>
-<dt>O que fizemos</dt><dd>Conferida com um recálculo independente em Python. <span class="falta">[algo que mudou na conferência, se houve]</span></dd></dl></div></div>
+<div class="d"><div><div class="tool">Claude</div><div class="verb">Manteve, depois de corrigir</div></div><div>
+<h3>Montar a planilha do ROI e o slide 5</h3>
+<dl><dt>A IA propôs</dt><dd>A planilha com fórmulas abertas e o slide em HTML, a partir do notebook 57. Na primeira versão, misturou o 14,2% do notebook 60 com o 14,3% dos slides, e o risco 1 foi para R$ 24,8 mil.</dd>
+<dt>O que fizemos</dt><dd>Um recálculo em Python bateu com a planilha. Voltei para R$ 24,7 mil depois do alerta da Fernanda. Com as revisões, a comparação do modelo passou para 470 × 259 e o risco 3 foi de R$ 3,7 mil para R$ 7,4 mil. Troquei o custo provisório de IA (R$ 0,01 por texto) pelo medido no app: US$ 7,27, cerca de R$ 42 por mês.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude</div><div class="verb">Descartou</div></div><div>
+<h3>Slide 3: o que comparar</h3>
+<dl><dt>A IA propôs</dt><dd>Comparar "agir antes" com "reagir no cancelamento".</dd>
+<dt>O que fizemos</dt><dd>Descartei e segui a decisão 3 da ata: desconto × desafio.</dd></dl></div></div>
 
 <h2 class="pessoa">João</h2>
 
 <div class="d"><div><div class="tool">Claude Code</div><div class="verb">Manteve, depois de conferir</div></div><div>
 <h3>Escrever e rodar os notebooks 54, 56 e 57</h3>
-<dl><dt>A IA propôs</dt><dd>K-means sem o nível de engajamento, perfil dos segmentos e os números dos slides. <span class="falta">[trecho do João]</span></dd>
-<dt>O que fizemos</dt><dd>Os números foram conferidos com as saídas dos notebooks. <span class="falta">[o que mudou, se houve]</span></dd></dl></div></div>
+<dl><dt>A IA propôs</dt><dd>Tirar o nível de engajamento do k-means, porque ele anda junto com os dias sem treinar (r = −0,83).</dd>
+<dt>O que fizemos</dt><dd>Mantive, porque a silhueta ficou em 0,30 e 94,1% das pessoas ficaram no mesmo segmento. Houve conflito entre 14,3% e 14,2% no Esfriando; fiquei com 14,3% em todos os slides.</dd></dl></div></div>
 
-<div class="d"><div><div class="tool">Claude Code</div><div class="verb"><span class="falta">[manteve, mudou ou descartou]</span></div></div><div>
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Mudou</div></div><div>
 <h3>Montar os slides 1, 2 e 6 e o Anexo A</h3>
-<dl><dt>A IA propôs</dt><dd>Os slides em HTML e PDF, as contas dos riscos sobre a planilha do Luca e o Anexo A a partir do <code>decisoes.md</code>. <span class="falta">[trecho do João]</span></dd>
-<dt>O que fizemos</dt><dd><span class="falta">[o que manteve ou mudou, e por quê]</span></dd></dl></div></div>
+<dl><dt>A IA propôs</dt><dd>Sete riscos no slide 6, um alerta do modelo que misturava bases e o Anexo A a partir do <code>decisoes.md</code>.</dd>
+<dt>O que fizemos</dt><dd>Fiquei com quatro riscos (revisão do Luca) e troquei o alerta para a mesma base: saída de 31% caindo para perto de 17%. No Anexo A, troquei a decisão do Drive pela do desafio no lugar do desconto, que sustenta o slide 3. O número de Inativos estava errado (169); a Fernanda apontou e virou 188.</dd></dl></div></div>
 
 <div class="d"><div><div class="tool">Claude Code</div><div class="verb">Erro da IA</div></div><div>
 <h3>Ler os diffs e rascunhar os comentários de revisão dos PRs</h3>
 <dl><dt>O que aconteceu</dt><dd>Um comentário de revisão saiu dizendo que o notebook tinha sido rodado antes de o João rodá-lo.</dd>
 <dt>O que fizemos</dt><dd>O João rodou o notebook depois e corrigiu o comentário.</dd></dl></div></div>
 
-<div class="foot">Fontes: <code>decisoes.md</code> (08/12 a 18/12); mensagens do Luca e do João ao grupo em 17 e 18/12; PRs #5, #11, #15 e #17; <code>saidas/app_20_mensagens.csv</code> (rodada de teste do app). Regra do guia do Board Deck: a IA pode estruturar, redigir, revisar e testar argumentos, mas não decide segmento, corte, caminho recomendado nem premissas do ROI.</div>
+<div class="foot">Fontes: <code>decisoes.md</code> (08/12 a 18/12); mensagens do Luca e do João ao grupo em 17 e 18/12; PRs #5, #11, #14, #15 e #17; planilha do ROI de 18/12; <code>saidas/app_20_mensagens.csv</code> (rodada de teste do app). Regra do guia do Board Deck: a IA pode estruturar, redigir, revisar e testar argumentos, mas não decide segmento, corte, caminho recomendado nem premissas do ROI.</div>
 </body></html>
