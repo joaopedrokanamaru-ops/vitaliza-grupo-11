@@ -1,0 +1,51 @@
+﻿n;grupo;objetivo_texto;data_do_cadastro;data_extraida;tipo_da_regra;sua_conferencia (certo / errado / perdeu)
+1;A: regra achou data;o mochilão é no começo de novembro, ficar em forma de novo 🔥👊;25/08/2025;05/11/2025;aproximada;certo
+2;A: regra achou data;meus 30 anos é em abril, quero perder uns 15kg;22/01/2025;15/04/2025;aproximada;certo
+3;A: regra achou data;preciso estar pronto pro verão até dezembro;22/11/2024;21/12/2024;aproximada;certo
+4;A: regra achou data;perder peso. tenho a viagem pra praia no fim de janeiro 😩❤️;09/11/2025;25/01/2026;aproximada;certo
+5;A: regra achou data;preciso estar pronta pra um pedal de 60km em meados de setembro;09/07/2026;15/09/2026;aproximada;certo
+6;A: regra achou data;quero perder uns 10kg até o verão até dezembro;02/11/2025;21/12/2025;aproximada;certo
+7;A: regra achou data;ficar em forma de novo até meu casamento em agosto;01/07/2025;15/08/2025;aproximada;certo
+8;A: regra achou data;o granfondo de1 60km e dia 8/10, melhorar meu pace;31/07/2023;08/10/2023;exata;certo
+9;A: regra achou data;perder peso até a viagem pra praia dia 01/05 🧘😩;06/04/2026;01/05/2026;exata;certo
+10;A: regra achou data;o casamento e dia 23/06, baixar o colesterol 😅;07/04/2025;23/06/2025;exata;certo
+11;A: regra achou data;perder peso. tenho a formatura dia 13/04;22/11/2025;13/04/2026;exata;certo
+12;A: regra achou data;um 5k é dia 9/12, baixar meu tempo nos 10k 💪🧘;29/07/2024;09/12/2024;exata;certo
+13;A: regra achou data;treinar com o pessoal do trabalho até a viagem pra praia dia 30/09;26/06/2026;30/09/2026;exata;certo
+14;A: regra achou data;definir o corpo até uma prova de 10k 15 de dezembro;11/11/2024;15/12/2024;exata;certo
+15;A: regra achou data;preciso estar pronta pra minha meia maratona daqui 4 semanas;18/05/2025;15/06/2025;relativa;certo
+16;A: regra achou data;parar de sentir dor nas costas ate o granfondo de 160km daqui 24 semanas 😂;27/10/2024;13/04/2025;relativa;certo
+17;A: regra achou data;cuidar da saúde, tô sedentário há anos até a viagem pra praia daqui 12 semanas 🙏;13/04/2025;06/07/2025;relativa;certo
+18;A: regra achou data;preciso estar pronta pra minha formatura daqui 42 dias;04/10/2024;15/11/2024;relativa;certo
+19;A: regra achou data;o evento da empresa é daqui 5 semanas, cuidar da saúde mental;28/09/2025;02/11/2025;relativa;certo
+20;A: regra achou data;uma prova de 10k é daqui 53 dias, ficar em forma de novo;18/10/2025;10/12/2025;relativa;certo
+21;B: fala de evento, regra não achou;baixar meu tempo nos 10k;08/09/2024;;;certo
+22;B: fala de evento, regra não achou;baixar meu tempo nos 10k;24/05/2025;;;certo
+23;B: fala de evento, regra não achou;run a half marathon;04/01/2021;;;certo
+24;B: fala de evento, regra não achou;baixar meu tempo nos 10k 🥵🥵;22/09/2023;;;certo
+25;B: fala de evento, regra não achou;baixar meu tempo no s10k 🙏;06/04/2026;;;certo
+26;B: fala de evento, regra não achou;run a half marathon;26/08/2026;;;certo
+27;B: fala de evento, regra não achou;baixar meu tempo nos 10k 🧘;21/03/2025;;;certo
+28;B: fala de evento, regra não achou;preciso estar pronta pra minha meia maratona em meados de ouutbro;09/07/2024;;;perdeu (erro de digitação no mês)
+29;B: fala de evento, regra não achou;baixar meu tempo nos 10k;05/02/2025;;;certo
+30;B: fala de evento, regra não achou;baixar meu tempo nos 10k 💪;16/01/2025;;;certo
+31;B: fala de evento, regra não achou;run a half marathon;20/08/2023;;;certo
+32;B: fala de evento, regra não achou;run a half marathon;14/12/2025;;;certo
+33;B: fala de evento, regra não achou;secar a barriga até o casamento da minha irmã 19 den ovembro ✨❤️;01/08/2026;;;perdeu (erro de digitação no mês)
+34;B: fala de evento, regra não achou;baixar meu tempo nos 10k;10/03/2026;;;certo
+35;B: fala de evento, regra não achou;baixar meu tempo nos 10k;03/10/2025;;;certo
+36;B: fala de evento, regra não achou;baixar meu tempo nos 10k;20/11/2024;;;certo
+37;B: fala de evento, regra não achou;run a half marathon;16/02/2026;;;certo
+38;B: fala de evento, regra não achou;baixar meu tempo nos 10k 😅💪;10/08/2026;;;certo
+39;B: fala de evento, regra não achou;baixar meu tempo nos 10k ❤️;05/10/2024;;;certo
+40;B: fala de evento, regra não achou;run a half marathon;25/01/2026;;;certo
+41;C: sem palavra de evento;baixar o colesterol;25/09/2022;;;certo
+42;C: sem palavra de evento;cuidar da saúde, tô sedentário há anos 😅🏃;23/12/2024;;;certo
+43;C: sem palavra de evento;ter mais disposição no dia a dia;19/01/2025;;;certo
+44;C: sem palavra de evento;um pedal de 60km é daqui 17 semanas, treinar com planilha de verdade ❤️🏃‍♀️;18/09/2024;15/01/2025;relativa;certo
+45;C: sem palavra de evento;controlar a pressão;11/08/2025;;;certo
+46;C: sem palavra de evento;ficar em forma de novo;12/02/2025;;;certo
+47;C: sem palavra de evento;achar uma galera pra correr 🏃;04/10/2025;;;certo
+48;C: sem palavra de evento;dormir melhor;26/11/2025;;;certo
+49;C: sem palavra de evento;parar de sentir dor nas costas 😩;18/10/2023;;;certo
+50;C: sem palavra de evento;definir o corpo;15/09/2025;;;certo
