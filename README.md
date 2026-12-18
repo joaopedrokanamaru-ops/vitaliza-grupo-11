@@ -90,7 +90,7 @@ mensagem escrita pela IA, com as checagens e o custo. Ele não envia nada a ning
 `python app/preparar_dados.py`.
 
 **3. Abrir a tela.** `python -m streamlit run app/app.py`, em http://127.0.0.1:8501. Os exemplos da barra lateral
-cobrem cada caso: WhatsApp, push e e-mail, CS, fora do corte, Inativo, Esfriando e grupo controle.
+cobrem cada caso: WhatsApp, push e e-mail, atendimento (CS), risco baixo, Inativo, Esfriando e grupo controle. A tela segue de cima para baixo: quem é a pessoa, o risco, se recebe contato e por quê, a mensagem e a conferência; o que é técnico fica nas partes "Por dentro" e "Detalhes técnicos".
 
 **4. Ligar a IA (opcional).** Sem chave, a tela mostra mensagens de exemplo. Para gerar na hora, crie um arquivo
 `.env` na pasta do projeto com a linha `GEMINI_API_KEY=` seguida da sua chave, criada em https://aistudio.google.com/apikey. O `.env`

@@ -255,12 +255,14 @@ def test_tela_abre_em_todas_as_situacoes(monkeypatch):
     for situacao in tela.sidebar.radio[1].options:
         tela.sidebar.radio[1].set_value(situacao).run()
         assert not tela.exception, situacao
-        recebe = situacao in ("Recebe WhatsApp", "Recebe push e e-mail", "Vai para o CS")
+        recebe = situacao in ("Recebe WhatsApp", "Recebe push e e-mail", "Recebe o atendimento (CS)")
         assert any("Recebe contato" in s.value for s in tela.success) == recebe
-        assert any("Não recebe contato" in e.value for e in tela.error) != recebe
+        assert any("Não recebe contato" in i.value for i in tela.info) != recebe
         assert not tela.button
-    tela.sidebar.radio[0].set_value("Buscar na lista").run()
-    assert not tela.exception and len(tela.sidebar.selectbox) == 3
+    tela.sidebar.radio[0].set_value("Procurar na lista").run()
+    assert not tela.exception and len(tela.sidebar.selectbox) == 2
+    tela.sidebar.checkbox[0].check().run()                  # só quem recebe contato
+    assert not tela.exception and any("Recebe contato" in s.value for s in tela.success)
 
 
 def test_tela_gera_uma_vez_e_guarda(monkeypatch):
@@ -278,9 +280,10 @@ def test_tela_gera_uma_vez_e_guarda(monkeypatch):
     assert chamadas == []                                   # abrir a tela não chama a IA
     tela.button[0].click().run()
     assert len(chamadas) == 1 and any("Não pode ser enviada" in e.value for e in tela.error)
-    tela.sidebar.radio[1].set_value("Vai para o CS").run()
+    tela.sidebar.radio[1].set_value("Recebe o atendimento (CS)").run()
     tela.sidebar.radio[1].set_value("Recebe WhatsApp").run()
-    assert len(chamadas) == 1 and tela.button[0].label == "Gerar outra"
+    assert len(chamadas) == 1 and tela.button[0].label == "Pedir outra versão à IA"
+    assert any("Não pode ser enviada" in e.value for e in tela.error)   # a mensagem gerada continua na tela
 
 
 def test_desiste_quando_o_gemini_nao_responde():
