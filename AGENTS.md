@@ -7,8 +7,9 @@ quem sai, por quê e em quem vale a pena agir. Enunciado e dicionário de dados 
 ## Os dados
 - Os arquivos originais estão em dados/brutos/. Nunca altere, mova ou apague esses arquivos.
 - Data de corte: 30/09/2026. Nenhuma análise usa informação posterior ao corte.
-- assinaturas.csv é um retrato de 01/10/2026, não um histórico. Para a situação de um
-  assinante numa data, use eventos_assinatura.csv.
+- assinaturas.csv é um retrato de 01/10/2026, não um histórico. Para a situação no corte
+  (30/09/2026), use o retrato: não há eventos depois do corte. Para a situação numa data
+  anterior, use eventos_assinatura.csv.
 - As lojas gravam horários em UTC (terminados em "Z"); o site grava em horário de Brasília.
 - atividades.parquet é lido com pandas e pyarrow.
 

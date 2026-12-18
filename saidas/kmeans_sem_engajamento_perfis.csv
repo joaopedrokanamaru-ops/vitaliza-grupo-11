@@ -1,0 +1,9 @@
+﻿,segmento,assinantes,treinos_por_semana,dias_sem_treinar,meses_de_casa,pct_ar_livre,pct_engaj_alto,pct_anual,pct_renov_desligada
+oficial (com engajamento),Recém-chegados,2092,0.93,2.0,0.9,70.0,91.87,37.62,3.44
+oficial (com engajamento),Esfriando,2876,0.62,18.0,9.95,76.33,0.0,78.13,52.23
+oficial (com engajamento),Ativos ao ar livre,5001,2.57,1.0,10.8,80.77,98.78,53.51,4.74
+oficial (com engajamento),Ativos em ambiente fechado,4030,2.41,1.0,10.5,14.53,94.96,50.05,4.44
+sem engajamento,Recém-chegados,2144,0.93,2.0,0.9,70.37,89.32,37.13,3.12
+sem engajamento,Esfriando,2935,0.54,18.0,10.4,79.17,14.24,79.93,54.11
+sem engajamento,Ativos ao ar livre,4693,2.72,1.0,10.7,80.7,96.97,52.31,2.77
+sem engajamento,Ativos em ambiente fechado,4227,2.33,1.0,10.4,14.29,90.02,50.39,4.85

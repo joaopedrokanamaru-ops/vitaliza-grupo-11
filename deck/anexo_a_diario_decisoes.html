@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Anexo A do Board Deck da parte 2: diário de decisões (dono: João Pedro). Rascunho de 16/12/2026.
+     Cada número vem do decisoes.md, das atas em docs/atas/ ou do notebook citado na linha.
+     PDF: Chrome headless com --print-to-pdf --no-pdf-header-footer; página A4. -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Vitaliza · Board Deck · Anexo A · Diário de decisões</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:16mm 15mm 14mm}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;color:#1b2333;font-family:Inter,sans-serif;font-size:9.6pt;line-height:1.42}
+.eyebrow{font-size:8.5pt;letter-spacing:1.6px;color:#c8372d;font-weight:600}
+h1{font-family:"Space Grotesk";font-weight:600;font-size:19pt;line-height:1.2;margin:4px 0 6px}
+.lead{color:#2b3242;margin-bottom:12px;max-width:170mm}
+.d{border-top:1.2px solid #d6d2cb;padding:8px 0 9px;break-inside:avoid;display:grid;grid-template-columns:27mm 1fr;gap:0 5mm}
+.d .when{font-family:"Space Grotesk";font-weight:600;font-size:10.5pt;color:#c8372d}
+.d .who{font-size:8.3pt;color:#4d5565;margin-top:2px}
+.d h2{font-size:10.6pt;font-weight:600;margin-bottom:3px}
+.d dl{display:grid;grid-template-columns:30mm 1fr;gap:2px 4mm}
+.d dt{color:#4d5565;font-size:8.6pt;padding-top:1px}
+.foot{border-top:1.2px solid #d6d2cb;margin-top:6px;padding-top:7px;font-size:8.3pt;color:#4d5565}
+code{font-size:8.4pt}
+</style></head><body>
+
+<div class="eyebrow">ANEXO A · DIÁRIO DE DECISÕES</div>
+<h1>Oito decisões que mudaram a entrega entre a parte 1 e a parte 2</h1>
+<p class="lead">Cada decisão traz o que foi descartado, o número que pesou e o que ela mudou no deck. O registro completo, desde 31/10, está em <code>decisoes.md</code> e nas atas de <code>docs/atas/</code>.</p>
+
+<div class="d"><div><div class="when">05/12</div><div class="who">Plano da Fernanda (04/12), aceito pelo João e pelo Luca</div></div><div>
+<h2>Uma definição de saída para tudo: cancelar ou desligar a renovação em 60 dias</h2>
+<dl><dt>Descartado</dt><dd>Contar só a assinatura encerrada.</dd>
+<dt>Por quê</dt><dd>É a definição das aulas, e o feedback da parte 1 pediu a mesma régua no modelo, nos slides e na mensagem. Ela muda a conclusão: nos Inativos contatados, a saída foi de 34,3% contra 8,9% sem contato; contando só quem cancelou até 29/09, foi de 5,0% contra 3,7%.</dd>
+<dt>O que mudou</dt><dd>O alvo do modelo e os números dos slides 2, 4 e 6. A outra definição vai para o apêndice.</dd></dl></div></div>
+
+<div class="d"><div><div class="when">05/12</div><div class="who">Proposta do João; Fernanda e Luca concordaram no grupo</div></div><div>
+<h2>Cada um no próprio branch, com revisão de outra pessoa antes de entrar</h2>
+<dl><dt>Descartado</dt><dd>Mexer direto no arquivo do colega, como aconteceu no slide 3 da parte 1.</dd>
+<dt>Por quê</dt><dd>O critério de ambiente e contribuição da parte 1 ficou em "Não atende": o trabalho não foi dividido e nenhum PR foi revisado.</dd>
+<dt>O que mudou</dt><dd>Revisão em roda (João revisa a Fernanda, a Fernanda revisa o Luca, o Luca revisa o João). A <code>main</code> ficou protegida: nada entra sem a aprovação de outra pessoa.</dd></dl></div></div>
+
+<div class="d"><div><div class="when">05/12</div><div class="who">Plano da Fernanda (04/12); João e Luca concordaram</div></div><div>
+<h2>Recomendar o desafio de 6 semanas no lugar do desconto</h2>
+<dl><dt>Descartado</dt><dd>O desconto de 30% por 3 meses como alavanca principal.</dd>
+<dt>Por quê</dt><dd>Na campanha sorteada de 10/08, o desafio segurou igual ou mais que o cupom em todos os segmentos da lista (Recém-chegados 9,9% contra 13,7%; ar livre 8,3% nos dois; ambiente fechado 6,7% contra 9,0%) e não paga desconto a quem ficaria de qualquer jeito.</dd>
+<dt>O que mudou</dt><dd>O slide 3 recomenda o desafio e o trata como hipótese a medir com grupo controle na semana 11. O desconto volta só para os Recém-chegados do mensal se o desafio não segurar.</dd></dl></div></div>
+
+<div class="d"><div><div class="when">07/12</div><div class="who">João propôs no PR #6; Fernanda e Luca aprovaram</div></div><div>
+<h2>Segmentos refeitos sem o nível de engajamento</h2>
+<dl><dt>Descartado</dt><dd>Manter os segmentos da parte 1.</dd>
+<dt>Por quê</dt><dd>O nível de engajamento era uma faixa dos dias sem treinar (r = −0,83) e contava a recência duas vezes. Sem ele, a silhueta fica em 0,30, a ordem de risco não muda e 94,1% dos assinantes ficam no mesmo segmento.</dd>
+<dt>O que mudou</dt><dd>821 dos 13.999 elegíveis trocaram de segmento. O slide 2, o modelo e a mensagem usam a versão nova (notebook 54).</dd></dl></div></div>
+
+<div class="d"><div><div class="when">08/12</div><div class="who">Fernanda</div></div><div>
+<h2>Treino do modelo em fotos que não se misturam com o teste</h2>
+<dl><dt>Descartado</dt><dd>O treino da v1, na foto de 30/06.</dd>
+<dt>Por quê</dt><dd>As janelas de 60 dias do treino e do teste dividiam um mês: 790 das 1.468 saídas do teste eram a mesma saída do treino. A AUC da v1 caía de 0,705 para 0,649 sem elas.</dd>
+<dt>O que mudou</dt><dd>A v2 treina nas fotos de 31/03, 30/04 e 31/05 e testa em 31/07. A nota média do teste (17,4%) segue acima da saída real (12,6%), e isso virou um risco no slide 6.</dd></dl></div></div>
+
+<div class="d"><div><div class="when">12/12</div><div class="who">Fernanda propôs; o grupo confirmou</div></div><div>
+<h2>O corte da lista é o tamanho que a operação aguenta</h2>
+<dl><dt>Descartado</dt><dd>O corte fixo de 0,25 sugerido na aula de 26/11.</dd>
+<dt>Por quê</dt><dd>Em 30/09, a nota 0,25 marcaria 2.250 pessoas, 450 além do teto de 1.500 WhatsApps e 300 atendimentos de CS por mês.</dd>
+<dt>O que mudou</dt><dd>Dois níveis no slide 4: as 1.800 maiores notas recebem contato pago, e os 30% maiores recebem o desafio por push e e-mail.</dd></dl></div></div>
+
+<div class="d"><div><div class="when">12/12</div><div class="who">Fernanda</div></div><div>
+<h2>Não reconstruir a frase de precisão ou recall de 24/11</h2>
+<dl><dt>Descartado</dt><dd>Escrever agora uma frase com a data de 24/11, como pede o guia do slide 4.</dd>
+<dt>Por quê</dt><dd>O grupo não registrou a frase, e ela não está nas anotações das aulas. Escrever uma hoje seria inventar um registro.</dd>
+<dt>O que mudou</dt><dd>O slide 4 diz que a frase não foi registrada e cita a hipótese escrita na ficha de definições em 04/12: recall nos Recém-chegados.</dd></dl></div></div>
+
+<div class="d"><div><div class="when">12 e 14/12</div><div class="who">Inativos: Fernanda. Esfriando: Luca e João propuseram, Fernanda aprovou</div></div><div>
+<h2>Inativos e Esfriando fora de qualquer contato</h2>
+<dl><dt>Descartado</dt><dd>Deixar a nota decidir (169 dos 494 Inativos pontuados entrariam na lista) e, para o Esfriando, o "monitorar e testar" da parte 1.</dd>
+<dt>Por quê</dt><dd>Na campanha sorteada de 10/08, o contato levou a saída dos Inativos de 8,9% para 33% a 36%. No Esfriando, desafio e conteúdo levaram a saída de 14% para 20% (intervalo de 95% de +1,8 a +10,5 pontos).</dd>
+<dt>O que mudou</dt><dd>1.840 pessoas ficam sem contato e as vagas vão para as notas seguintes. O Esfriando só volta com um teste pequeno depois da semana 11. No slide 6, o risco de errar essa regra custa até R$ 24,8 mil por mês.</dd></dl></div></div>
+
+<div class="foot">Fontes: <code>decisoes.md</code> (linhas de 05/12 a 14/12); <code>docs/atas/2026-12-05_divisao_pos_feedback.md</code>; notebooks 54, 57 (seção 2b, campanha por mensagem), 58, 59 e 60; planilha do ROI (aba Riscos em R$).</div>
+</body></html>
