@@ -1,0 +1,22 @@
+﻿variável,tipo,medida,efeito,diferencia
+Atingida pela falha de GPS,categórica,V de Cramér,0.242,True
+Seguidores,numérica,ε² (Kruskal),0.1571,True
+Posts (90 dias),numérica,ε² (Kruskal),0.1524,True
+Abriu chamado ao suporte,categórica,V de Cramér,0.1521,True
+Seguindo,numérica,ε² (Kruskal),0.1401,True
+Teve cobrança recusada,categórica,V de Cramér,0.1187,True
+Objetivo declarado,categórica,V de Cramér,0.1177,True
+Treinou acompanhado (90 dias),categórica,V de Cramér,0.0976,False
+Entrou com cupom,categórica,V de Cramér,0.096,False
+Canal de aquisição,categórica,V de Cramér,0.058,False
+Sistema,categórica,V de Cramér,0.0512,False
+Nível declarado,categórica,V de Cramér,0.0408,False
+Dias por semana declarados,numérica,ε² (Kruskal),0.0322,True
+Canal de cobrança,categórica,V de Cramér,0.0301,False
+Chamados ao suporte,numérica,ε² (Kruskal),0.0235,True
+Loja × site,categórica,V de Cramér,0.0233,False
+Faixa de idade,categórica,V de Cramér,0.0219,False
+Região,categórica,V de Cramér,0.0163,False
+Tem relógio,categórica,V de Cramér,0.0138,False
+Sexo,categórica,V de Cramér,0.0136,False
+Idade,numérica,ε² (Kruskal),0.0009,False
