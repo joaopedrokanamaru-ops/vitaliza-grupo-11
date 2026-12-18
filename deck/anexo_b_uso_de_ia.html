@@ -1,0 +1,109 @@
+<!doctype html>
+<!-- Anexo B do Board Deck da parte 2: registro de uso de IA (dona: Fernanda). Rascunho de 18/12/2026.
+     Usos de cada integrante nas palavras que cada um mandou ao grupo em 17 e 18/12; os da Fernanda vêm do decisoes.md.
+     Itens com a classe "falta" esperam o trecho de quem fez o uso.
+     PDF: Chrome headless com --print-to-pdf --no-pdf-header-footer; página A4. -->
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Vitaliza · Board Deck · Anexo B · Registro de uso de IA</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:16mm 15mm 14mm}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;color:#1b2333;font-family:Inter,sans-serif;font-size:9.4pt;line-height:1.36}
+.eyebrow{font-size:8.5pt;letter-spacing:1.6px;color:#c8372d;font-weight:600}
+h1{font-family:"Space Grotesk";font-weight:600;font-size:19pt;line-height:1.2;margin:4px 0 6px}
+.lead{color:#2b3242;margin-bottom:10px;max-width:175mm}
+h2.pessoa{font-family:"Space Grotesk";font-weight:600;font-size:11.5pt;margin:9px 0 2px;break-after:avoid}
+.d{border-top:1.2px solid #d6d2cb;padding:6px 0 6px;break-inside:avoid;display:grid;grid-template-columns:30mm 1fr;gap:0 5mm}
+.d .tool{font-family:"Space Grotesk";font-weight:600;font-size:10pt;color:#c8372d}
+.d .verb{font-size:8.3pt;color:#4d5565;margin-top:2px}
+.d h3{font-size:10.2pt;font-weight:600;margin-bottom:3px}
+.d dl{display:grid;grid-template-columns:31mm 1fr;gap:2px 4mm}
+.d dt{color:#4d5565;font-size:8.5pt;padding-top:1px}
+.falta{background:#fde9e7;outline:1.2px dashed #c8372d;padding:0 3px}
+.foot{border-top:1.2px solid #d6d2cb;margin-top:8px;padding-top:7px;font-size:8.3pt;color:#4d5565}
+code{font-size:8.3pt}
+</style></head><body>
+
+<div class="eyebrow">ANEXO B · REGISTRO DE USO DE IA</div>
+<h1>A IA escreveu, contou e revisou; segmento, corte, caminho e premissas foram decididos pelo grupo</h1>
+<p class="lead">Para cada uso: a ferramenta, para quê, o que a IA propôs e o que o grupo manteve, mudou ou descartou, com o motivo. As decisões estão no Anexo A. Toda conta feita com IA foi conferida contra a saída do notebook, a planilha ou o enunciado do case v1; os erros que a IA cometeu também estão aqui.</p>
+
+<h2 class="pessoa">Fernanda</h2>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Mudou</div></div><div>
+<h3>Escrever e rodar os notebooks do modelo (58, 59 e 60)</h3>
+<dl><dt>A IA propôs</dt><dd>Para separar o treino do teste, que dividiam um mês, levar o treino para a foto de 31/05.</dd>
+<dt>O que fizemos</dt><dd>Empilhamos as fotos de 31/03, 30/04 e 31/05, com teste em 31/07. Mais meses no treino, sem tocar no teste: AUC de 0,647 contra 0,642 só com 31/05 (<code>decisoes.md</code>, 08/12).</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Descartou</div></div><div>
+<h3>Ler o vão entre o treino e o teste do Random Forest</h3>
+<dl><dt>A IA propôs</dt><dd>O diagnóstico de que o Random Forest "decorou" o treino (AUC de 0,84 no treino contra 0,705 no teste).</dd>
+<dt>O que fizemos</dt><dd>Descartamos. A validação cruzada (0,704) bate com o teste, e 24 configurações mais contidas não melhoraram o teste. A AUC do treino de uma floresta é sempre alta, porque cada árvore já viu aquelas pessoas.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Descartou</div></div><div>
+<h3>Decidir se valia testar mais variáveis no modelo</h3>
+<dl><dt>A IA propôs</dt><dd>Parar os testes por causa do prazo de entrega.</dd>
+<dt>O que fizemos</dt><dd>Seguimos testando, com uma regra combinada antes de rodar (ganho maior que duas vezes a margem de erro em 15 partes). O post que anuncia um evento no feed entrou e levou a AUC do teste de 0,660 para 0,690.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Mudou</div></div><div>
+<h3>Tirar a data do evento do texto livre do cadastro</h3>
+<dl><dt>A IA propôs</dt><dd>Regras escritas para achar datas ("dia 7/01", "daqui 13 semanas", "em abril") e, como alternativa, um LLM lendo os textos.</dd>
+<dt>O que fizemos</dt><dd>Ficaram as regras, sem LLM: elas acham data em 13.799 cadastros, e o LLM recuperaria cerca de 100 textos. Conferi à mão uma amostra de 50 textos e achei 2 perdas por erro de digitação; entrou uma regra para isso.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Manteve, depois de corrigir</div></div><div>
+<h3>Slide 4: comparar o modelo com a regra simples</h3>
+<dl><dt>A IA propôs</dt><dd>"O modelo pega 540 saídas; a regra pega 420 (+29%)", com todo mundo nas duas listas.</dd>
+<dt>O que fizemos</dt><dd>O João apontou na revisão que a tabela do mesmo slide já tirava Inativos e Esfriando. Refeita com a mesma regra do plano: 470 contra 259 (+81%). A regra simples punha 1.569 Inativos e Esfriando nos 1.800 nomes.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code e Gemini</div><div class="verb">Mudou</div></div><div>
+<h3>Montar o app que dá a nota e escreve a mensagem</h3>
+<dl><dt>A IA propôs</dt><dd>Usar o Claude para escrever as mensagens dentro do app.</dd>
+<dt>O que fizemos</dt><dd>Trocamos pelo Gemini no nível gratuito, porque o grupo não tem plano pago. Nele, o Google pode usar o que é enviado, então só vão dados fictícios do case, sem nome nem e-mail. A conferência automática barrou <span class="falta">4 das 19</span> mensagens da rodada de teste <span class="falta">[fechar com a rodada de 20 e a leitura humana]</span>.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Erro da IA</div></div><div>
+<h3>Juntar os PRs empilhados na main (18/12)</h3>
+<dl><dt>O que aconteceu</dt><dd>A IA juntou o #10 na branch do #9 antes de o #9 entrar. O commit novo derrubou a aprovação do João no #9.</dd>
+<dt>O que fizemos</dt><dd>Pedimos a aprovação de novo. Com PRs empilhados, juntar só quando der para pedir uma reaprovação de uma vez.</dd></dl></div></div>
+
+<h2 class="pessoa">Luca</h2>
+
+<div class="d"><div><div class="tool">Claude</div><div class="verb"><span class="falta">[manteve, mudou ou descartou]</span></div></div><div>
+<h3>Estudar as aulas: resumos a partir dos slides e das gravações</h3>
+<dl><dt>A IA propôs</dt><dd><span class="falta">[trecho do Luca]</span></dd>
+<dt>O que fizemos</dt><dd><span class="falta">[o que manteve ou mudou, e por quê]</span></dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude</div><div class="verb"><span class="falta">[manteve, mudou ou descartou]</span></div></div><div>
+<h3>Aprender o fluxo do GitHub e conferir os números dos PRs antes de aprovar</h3>
+<dl><dt>A IA propôs</dt><dd><span class="falta">[trecho do Luca]</span></dd>
+<dt>O que fizemos</dt><dd><span class="falta">[o que manteve ou mudou, e por quê]</span></dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude</div><div class="verb">Mudou</div></div><div>
+<h3>Rascunhar as regras da mensagem (v1 a v4)</h3>
+<dl><dt>A IA propôs</dt><dd>Rascunhos a partir da ata, dos notebooks e das revisões da Fernanda. <span class="falta">[trecho de uma versão]</span></dd>
+<dt>O que fizemos</dt><dd>Quatro versões, cada uma com as revisões do grupo: definição de saída igual à do slide 2, desconto só em reais, Esfriando fora da lista, sem nome no prompt e a nota de risco nunca no texto.</dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude</div><div class="verb">Manteve, depois de conferir</div></div><div>
+<h3>Montar a planilha do ROI e os slides 3 e 5</h3>
+<dl><dt>A IA propôs</dt><dd>A planilha com fórmulas abertas e os slides em HTML, a partir da planilha e do notebook 57. <span class="falta">[trecho]</span></dd>
+<dt>O que fizemos</dt><dd>Conferida com um recálculo independente em Python. <span class="falta">[algo que mudou na conferência, se houve]</span></dd></dl></div></div>
+
+<h2 class="pessoa">João</h2>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Manteve, depois de conferir</div></div><div>
+<h3>Escrever e rodar os notebooks 54, 56 e 57</h3>
+<dl><dt>A IA propôs</dt><dd>K-means sem o nível de engajamento, perfil dos segmentos e os números dos slides. <span class="falta">[trecho do João]</span></dd>
+<dt>O que fizemos</dt><dd>Os números foram conferidos com as saídas dos notebooks. <span class="falta">[o que mudou, se houve]</span></dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb"><span class="falta">[manteve, mudou ou descartou]</span></div></div><div>
+<h3>Montar os slides 1, 2 e 6 e o Anexo A</h3>
+<dl><dt>A IA propôs</dt><dd>Os slides em HTML e PDF, as contas dos riscos sobre a planilha do Luca e o Anexo A a partir do <code>decisoes.md</code>. <span class="falta">[trecho do João]</span></dd>
+<dt>O que fizemos</dt><dd><span class="falta">[o que manteve ou mudou, e por quê]</span></dd></dl></div></div>
+
+<div class="d"><div><div class="tool">Claude Code</div><div class="verb">Erro da IA</div></div><div>
+<h3>Ler os diffs e rascunhar os comentários de revisão dos PRs</h3>
+<dl><dt>O que aconteceu</dt><dd>Um comentário de revisão saiu dizendo que o notebook tinha sido rodado antes de o João rodá-lo.</dd>
+<dt>O que fizemos</dt><dd>O João rodou o notebook depois e corrigiu o comentário.</dd></dl></div></div>
+
+<div class="foot">Fontes: <code>decisoes.md</code> (08/12 a 18/12); mensagens do Luca e do João ao grupo em 17 e 18/12; PRs #5, #11, #15 e #17; <code>saidas/app_20_mensagens.csv</code> (rodada de teste do app). Regra do guia do Board Deck: a IA pode estruturar, redigir, revisar e testar argumentos, mas não decide segmento, corte, caminho recomendado nem premissas do ROI.</div>
+</body></html>
