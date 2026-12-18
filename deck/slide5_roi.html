@@ -2,7 +2,7 @@
 <!-- Board Deck da parte 2 · slide 5 (dono: Luca).
      Todos os números em reais vêm da planilha do ROI do grupo (abas Premissas e ROI), que parte do enunciado (seção 03),
      do notebook 60 (níveis da lista, saída sem contato por faixa e efeito dentro da lista) e do slide 4 (marcos).
-     Itens marcados com a classe "falta" esperam o custo de IA e a captura do app (Fernanda).
+     O custo de IA e a mensagem do u_8bd9b831 vêm do app (saidas/app_20_mensagens.csv, PR #21, 18/12).
      Gerar o PDF: Chrome headless com --print-to-pdf (ou python deck/montar_deck.py); a página tem 1440 x 810 px. -->
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Vitaliza · Board Deck · slide 5</title>
@@ -42,8 +42,8 @@ tr.total td.n{font-weight:600}
 <tr><td>Pessoas retidas</td><td class="n">95</td><td class="n red">213</td><td class="n">356</td></tr>
 <tr><td>Valor dos retidos</td><td class="n">R$ 5,6 mil</td><td class="n red">R$ 25,4 mil</td><td class="n">R$ 105,6 mil</td></tr>
 <tr><td>Custo total</td><td class="n">R$ 5,5 mil</td><td class="n red">R$ 5,5 mil</td><td class="n">R$ 5,5 mil</td></tr>
-<tr><td>Resultado líquido</td><td class="n">R$ 0,1 mil</td><td class="n red">R$ 19,8 mil</td><td class="n">R$ 100,0 mil</td></tr>
-<tr><td>ROI · payback</td><td class="n">2% · 2,0 meses</td><td class="n red">359% · 0,9 mês</td><td class="n">1.813% · 0,5 mês</td></tr>
+<tr><td>Resultado líquido</td><td class="n">R$ 0,2 mil</td><td class="n red">R$ 19,9 mil</td><td class="n">R$ 100,1 mil</td></tr>
+<tr><td>ROI · payback</td><td class="n">3% · 1,9 mês</td><td class="n red">363% · 0,9 mês</td><td class="n">1.828% · 0,5 mês</td></tr>
 <tr><td>O que muda</td><td class="small">Efeito de 12%; o retido fica 2 meses</td><td class="small">Efeito de 27%; fica 4 meses; WhatsApp e CS sem efeito extra</td><td class="small">Efeito de 40%; fica 6 meses e conta o CAC; WhatsApp +10% e CS +20%</td></tr>
 </table>
 </div>
@@ -55,8 +55,8 @@ tr.total td.n{font-weight:600}
 <tr><td>WhatsApp (R$ 0,40)</td><td class="n">1.350</td><td class="n">R$ 540</td></tr>
 <tr><td>Push e e-mail (R$ 0,01)</td><td class="n">3.374</td><td class="n">R$ 34</td></tr>
 <tr><td>Desafio de 6 semanas</td><td class="n">—</td><td class="n">R$ 0</td></tr>
-<tr><td>IA: 8.368 textos</td><td class="n">—</td><td class="n"><span class="falta">R$ 84</span></td></tr>
-<tr class="total"><td>Total</td><td></td><td class="n red">R$ 5.517</td></tr>
+<tr><td>IA: 8.368 textos</td><td class="n">—</td><td class="n">R$ 42</td></tr>
+<tr class="total"><td>Total</td><td></td><td class="n red">R$ 5.475</td></tr>
 </table>
 <p class="small" style="margin-top:6px">Contatos já sem os 10% de controle. Teto do CRM: R$ 40 mil por mês.</p>
 </div>
@@ -79,12 +79,12 @@ tr.total td.n{font-weight:600}
   </ul></div>
   <div class="box"><h3>A MENSAGEM DO APP</h3>
     <p class="small">u_8bd9b831 · Recém-chegado · WhatsApp · desafio</p>
-    <div class="msg">"Oi! Você fez 4 treinos no seu primeiro mês. Que tal treinar com planilha de verdade? Montamos um desafio de 6 semanas de corrida no seu ritmo, 2 dias por semana. É só abrir o app e tocar em Desafios. Bora?"</div>
-    <p class="small" style="margin-top:5px"><span class="falta">Texto esperado pelas regras; trocar pela captura do app</span></p>
+    <div class="msg">"Que bom ter você por aqui. Para evoluir na corrida, o desafio de 6 semanas te dá um plano direto. Para participar, abra o app e toque em Desafios."</div>
+    <p class="small" style="margin-top:5px">Escrita pelo Gemini no app; passou nas checagens e na leitura humana. Custo: US$ 0,0007.</p>
   </div>
 </div>
 
-<div class="foot">Retidos = contatados × saída sem contato do nível × redução da saída; valor = retidos × R$ 118,88. CS e WhatsApp também recebem push e e-mail, e esse efeito conta uma vez. Payback = meses de margem dos retidos para pagar o custo de um mês. IA a R$ 0,01 por texto até a medida das 20 mensagens de teste; a infraestrutura do app entra no custo de servir (R$ 4,20, que já a inclui). Fontes: planilha do ROI; enunciado do case v1, seção 03; notebook 60, seções 3 e 3b; regras da mensagem v4.</div>
+<div class="foot">Retidos = contatados × saída sem contato do nível × redução da saída; valor = retidos × R$ 118,88. CS e WhatsApp também recebem push e e-mail, e esse efeito conta uma vez. Payback = meses de margem dos retidos para pagar o custo de um mês. IA: Gemini 3.5 Flash-Lite, US$ 7,27 por mês no nível pago (primeira rodada de testes; a final saiu por cerca de US$ 5,58, e ficamos com o valor mais alto), a R$ 5,7256 por dólar (PTAX de 17/12); hoje o app usa o nível gratuito. A infraestrutura do app entra no custo de servir (R$ 4,20, que já a inclui). Fontes: planilha do ROI; enunciado do case v1, seção 03; notebook 60, seções 3 e 3b; regras da mensagem v4; saidas/app_20_mensagens.csv.</div>
 </div>
 
 </body></html>
