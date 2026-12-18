@@ -1,0 +1,145 @@
+{
+  "origem": "Geradas pelo Gemini 3.5 Flash-Lite na rodada de 20 mensagens.",
+  "mensagens": {
+    "u_4cdea624|cs": {
+      "enviar": true,
+      "canal": "cs",
+      "assunto": "",
+      "texto": "Contexto: A pessoa é recém-chegada e costuma caminhar.\nOferta: O desafio de 6 semanas tem um plano prático na aba Desafios.\nNão dizer: Não cite metas, prazos ou o tempo de uso do aplicativo.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_f3a90c39|cs": {
+      "enviar": true,
+      "canal": "cs",
+      "assunto": "",
+      "texto": "Contexto: A pessoa é recém-chegada e caminha com frequência.\nOferta: Apresentar o desafio de 6 semanas como plano de treino no app.\nNão dizer: Que o desafio tem grupo, turma ou companhia.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_685809fe|cs": {
+      "enviar": true,
+      "canal": "cs",
+      "assunto": "",
+      "texto": "Contexto: A pessoa treina pedal e está ativa.\nOferta: Apresentar o desafio de 6 semanas como plano.\nNão dizer: Dados de risco ou frequência.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_84a66903|cs": {
+      "enviar": true,
+      "canal": "cs",
+      "assunto": "",
+      "texto": "Contexto: A pessoa treina funcional e quer evoluir no desempenho.\nOferta: Apresentar o desafio de 6 semanas no app.\nNão dizer: Prazo, preço, prêmio ou grupo.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_749bfb76|cs": {
+      "enviar": true,
+      "canal": "cs",
+      "assunto": "",
+      "texto": "Contexto: A pessoa treina funcional e está ativa, precisando de incentivo para continuar.\nOferta: Apresentar o desafio de 6 semanas no app.\nNão dizer: Nome, gênero, dias sem treinar ou nota de risco.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_8bd9b831|whatsapp": {
+      "enviar": true,
+      "canal": "whatsapp",
+      "assunto": "",
+      "texto": "Que bom ter você por aqui. Para evoluir na corrida, o desafio de 6 semanas te dá um plano direto. Para participar, abra o app e toque em Desafios.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_6b89a83b|whatsapp": {
+      "enviar": true,
+      "canal": "whatsapp",
+      "assunto": "",
+      "texto": "Quer voltar a focar na corrida e evoluir? O desafio de 6 semanas te dá um plano prático para retomar o ritmo. Para entrar, abra o app e toque em Desafios.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_e85a73b1|whatsapp": {
+      "enviar": true,
+      "canal": "whatsapp",
+      "assunto": "",
+      "texto": "Que bom ter você por aqui! Para evoluir na corrida, conheça o plano estruturado no desafio de 6 semanas. Para entrar, abra o app e acesse a aba Desafios 🏃",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_91ad0c93|whatsapp": {
+      "enviar": true,
+      "canal": "whatsapp",
+      "assunto": "",
+      "texto": "Bora continuar firme no treino de força? O desafio de 6 semanas te dá o plano ideal. Para entrar, abra o app e toque em Desafios.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_63c0c6ea|whatsapp": {
+      "enviar": true,
+      "canal": "whatsapp",
+      "assunto": "",
+      "texto": "Bora continuar na corrida com um plano estruturado? O desafio de 6 semanas te dá o roteiro certo. Para entrar, abra o app e toque em Desafios.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_8bd9b831|push": {
+      "enviar": true,
+      "canal": "push",
+      "assunto": "",
+      "texto": "Que bom ter você por aqui. Para evoluir na corrida, conheça o desafio de 6 semanas no app. 🏃",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_0f1e4105|push": {
+      "enviar": true,
+      "canal": "push",
+      "assunto": "",
+      "texto": "Que bom ter você por aqui. Conheça o desafio de 6 semanas de corrida para organizar seus treinos direto no app.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_ca5623ba|push": {
+      "enviar": true,
+      "canal": "push",
+      "assunto": "",
+      "texto": "Bora continuar na caminhada? O desafio de 6 semanas te dá um plano pronto. Toque em Desafios no app para entrar.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_c2a432a9|push": {
+      "enviar": true,
+      "canal": "push",
+      "assunto": "",
+      "texto": "Que bom ter você por aqui! Para organizar sua corrida, conheça o desafio de 6 semanas no app. 🏃",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_09ad544d|push": {
+      "enviar": true,
+      "canal": "push",
+      "assunto": "",
+      "texto": "Quer evoluir na corrida? O desafio de 6 semanas te dá o plano certo. Toque em Desafios no app para entrar.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_8bd9b831|email": {
+      "enviar": true,
+      "canal": "email",
+      "assunto": "Evolua na corrida com o desafio de 6 semanas",
+      "texto": "Que bom ter você por aqui. Para ajudar a evoluir na corrida, criamos o desafio de 6 semanas. É um plano prático para organizar seus passos direto no app. Para começar, abra o aplicativo e acesse a aba Desafios.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_0f1e4105|email": {
+      "enviar": true,
+      "canal": "email",
+      "assunto": "Um plano para sua corrida",
+      "texto": "Que bom ter você por aqui. Para organizar seus próximos passos na corrida, conheça o desafio de 6 semanas. É um plano prático direto no app, na aba Desafios. Boa leitura e bons treinos.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_ca5623ba|email": {
+      "enviar": true,
+      "canal": "email",
+      "assunto": "Um plano novo para sua caminhada",
+      "texto": "Quer dar mais foco para a sua caminhada? O desafio de 6 semanas traz um roteiro prático para seguir direto no aplicativo. Para começar, basta abrir o app e entrar na aba Desafios. É uma forma simples de organizar seus passos e manter a constância nos próximos dias.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_c2a432a9|email": {
+      "enviar": true,
+      "canal": "email",
+      "assunto": "Um plano para a sua corrida",
+      "texto": "Que bom ter você por aqui. Para organizar melhor sua corrida, conheça o desafio de 6 semanas no aplicativo. É um plano prático para seguir no dia a dia. Para participar, basta abrir o app e ir até a aba Desafios.",
+      "oferta": "desafio_6_semanas"
+    },
+    "u_09ad544d|email": {
+      "enviar": true,
+      "canal": "email",
+      "assunto": "Um plano novo para sua corrida",
+      "texto": "Bora continuar evoluindo na corrida? O desafio de 6 semanas traz um roteiro prático para te ajudar a melhorar o desempenho no treino.\n\nPara ver os detalhes e entrar, abra o app e acesse a aba Desafios.",
+      "oferta": "desafio_6_semanas"
+    }
+  }
+}

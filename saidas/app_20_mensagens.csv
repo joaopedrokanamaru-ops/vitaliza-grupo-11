@@ -1,0 +1,33 @@
+﻿canal,user_id,segmento,assunto,texto,passou_nas_checagens,falhas,tokens_entrada,tokens_saida,custo_dolar,tentativas,modelo,leitura_humana
+cs,u_4cdea624,Recém-chegados,,"Contexto: A pessoa é recém-chegada e costuma caminhar.
+Oferta: O desafio de 6 semanas tem um plano prático na aba Desafios.
+Não dizer: Não cite metas, prazos ou o tempo de uso do aplicativo.",True,,1438,104,0.0006914,1,gemini-3.5-flash-lite,ok
+cs,u_f3a90c39,Recém-chegados,,"Contexto: A pessoa é recém-chegada e caminha com frequência.
+Oferta: Apresentar o desafio de 6 semanas como plano de treino no app.
+Não dizer: Que o desafio tem grupo, turma ou companhia.",True,,1472,99,0.0006890999999999,1,gemini-3.5-flash-lite,ok
+cs,u_685809fe,Ativos ao ar livre,,"Contexto: A pessoa treina pedal e está ativa.
+Oferta: Apresentar o desafio de 6 semanas como plano.
+Não dizer: Dados de risco ou frequência.",True,,1458,86,0.0006524,1,gemini-3.5-flash-lite,ok
+cs,u_84a66903,Ativos em ambiente fechado,,"Contexto: A pessoa treina funcional e quer evoluir no desempenho.
+Oferta: Apresentar o desafio de 6 semanas no app.
+Não dizer: Prazo, preço, prêmio ou grupo.",True,,1456,93,0.0006693,1,gemini-3.5-flash-lite,ok
+cs,u_749bfb76,Ativos em ambiente fechado,,"Contexto: A pessoa treina funcional e está ativa, precisando de incentivo para continuar.
+Oferta: Apresentar o desafio de 6 semanas no app.
+Não dizer: Nome, gênero, dias sem treinar ou nota de risco.",True,,1459,102,0.0006927,1,gemini-3.5-flash-lite,ok
+whatsapp,u_8bd9b831,Recém-chegados,,"Que bom ter você por aqui. Para evoluir na corrida, o desafio de 6 semanas te dá um plano direto. Para participar, abra o app e toque em Desafios.",True,,1472,86,0.0006565999999999,1,gemini-3.5-flash-lite,ok
+whatsapp,u_6b89a83b,Ativos ao ar livre,,"Quer voltar a focar na corrida e evoluir? O desafio de 6 semanas te dá um plano prático para retomar o ritmo. Para entrar, abra o app e toque em Desafios.",True,,1455,89,0.000659,1,gemini-3.5-flash-lite,ok
+whatsapp,u_e85a73b1,Recém-chegados,,"Que bom ter você por aqui! Para evoluir na corrida, conheça o plano estruturado no desafio de 6 semanas. Para entrar, abra o app e acesse a aba Desafios 🏃",True,,1473,91,0.0006694,1,gemini-3.5-flash-lite,ok
+whatsapp,u_91ad0c93,Ativos em ambiente fechado,,"Bora continuar firme no treino de força? O desafio de 6 semanas te dá o plano ideal. Para entrar, abra o app e toque em Desafios.",True,,1441,82,0.0006372999999999,1,gemini-3.5-flash-lite,ok
+whatsapp,u_63c0c6ea,Ativos ao ar livre,,"Bora continuar na corrida com um plano estruturado? O desafio de 6 semanas te dá o roteiro certo. Para entrar, abra o app e toque em Desafios.",True,,1439,85,0.0006442,1,gemini-3.5-flash-lite,ok
+push,u_8bd9b831,Recém-chegados,,"Que bom ter você por aqui. Para evoluir na corrida, conheça o desafio de 6 semanas no app. 🏃",True,,1472,75,0.0006291,1,gemini-3.5-flash-lite,ok
+push,u_0f1e4105,Recém-chegados,,Que bom ter você por aqui. Conheça o desafio de 6 semanas de corrida para organizar seus treinos direto no app.,True,,1471,75,0.0006288,1,gemini-3.5-flash-lite,ok
+push,u_ca5623ba,Ativos ao ar livre,,Bora continuar na caminhada? O desafio de 6 semanas te dá um plano pronto. Toque em Desafios no app para entrar.,True,,1454,78,0.0006312,1,gemini-3.5-flash-lite,ok
+push,u_c2a432a9,Recém-chegados,,"Que bom ter você por aqui! Para organizar sua corrida, conheça o desafio de 6 semanas no app. 🏃",True,,1457,74,0.0006220999999999,1,gemini-3.5-flash-lite,ok
+push,u_09ad544d,Ativos ao ar livre,,Quer evoluir na corrida? O desafio de 6 semanas te dá o plano certo. Toque em Desafios no app para entrar.,True,,1455,77,0.000629,1,gemini-3.5-flash-lite,ok
+email,u_8bd9b831,Recém-chegados,Evolua na corrida com o desafio de 6 semanas,"Que bom ter você por aqui. Para ajudar a evoluir na corrida, criamos o desafio de 6 semanas. É um plano prático para organizar seus passos direto no app. Para começar, abra o aplicativo e acesse a aba Desafios.",True,,1472,113,0.0007240999999999,1,gemini-3.5-flash-lite,ok
+email,u_0f1e4105,Recém-chegados,Um plano para sua corrida,"Que bom ter você por aqui. Para organizar seus próximos passos na corrida, conheça o desafio de 6 semanas. É um plano prático direto no app, na aba Desafios. Boa leitura e bons treinos.",True,,1471,100,0.0006912999999999,1,gemini-3.5-flash-lite,ok
+email,u_ca5623ba,Ativos ao ar livre,Um plano novo para sua caminhada,"Quer dar mais foco para a sua caminhada? O desafio de 6 semanas traz um roteiro prático para seguir direto no aplicativo. Para começar, basta abrir o app e entrar na aba Desafios. É uma forma simples de organizar seus passos e manter a constância nos próximos dias.",True,,1454,116,0.0007262,1,gemini-3.5-flash-lite,ok
+email,u_c2a432a9,Recém-chegados,Um plano para a sua corrida,"Que bom ter você por aqui. Para organizar melhor sua corrida, conheça o desafio de 6 semanas no aplicativo. É um plano prático para seguir no dia a dia. Para participar, basta abrir o app e ir até a aba Desafios.",True,,1457,107,0.0007045999999999,1,gemini-3.5-flash-lite,ok
+email,u_09ad544d,Ativos ao ar livre,Um plano novo para sua corrida,"Bora continuar evoluindo na corrida? O desafio de 6 semanas traz um roteiro prático para te ajudar a melhorar o desempenho no treino.
+
+Para ver os detalhes e entrar, abra o app e acesse a aba Desafios.",True,,1455,108,0.0007065,1,gemini-3.5-flash-lite,ok

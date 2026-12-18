@@ -1,0 +1,44 @@
+﻿canal,user_id,segmento,assunto,texto,passou_nas_checagens,falhas,tokens_entrada,tokens_saida,custo_dolar,tentativas,modelo,leitura_humana
+cs,u_4cdea624,Recém-chegados,,"Contexto: A pessoa é recém-chegada e faz caminhada com frequência.
+Oferta: Apresentar o plano de treino do desafio de 6 semanas no app.
+Não dizer: Dar prazos, citar prêmios ou falar de grupos.",True,,1319,104,0.0006557,1,gemini-3.5-flash-lite,ok
+cs,u_f3a90c39,Recém-chegados,,"Contexto: A pessoa é recém-chegada e faz caminhada.
+Oferta: Apresentar o desafio de 6 semanas no app.
+Não dizer: Falar sobre treinar com outras pessoas.",True,,1353,93,0.0006384,1,gemini-3.5-flash-lite,ok
+cs,u_685809fe,Ativos ao ar livre,,"Contexto: A pessoa treina pedal ao ar livre e mantém o ritmo de três dias por semana.
+Oferta: Apresentar o plano do desafio de 6 semanas no app.
+Não dizer: Falar de grupo, prêmio ou garantia de resultado.",True,,1339,103,0.0006592,1,gemini-3.5-flash-lite,ok
+cs,u_84a66903,Ativos em ambiente fechado,,"Contexto: A pessoa treina funcional duas vezes por semana e quer evoluir no treino.
+Oferta: Apresentar o desafio de 6 semanas com seu plano de treino.
+Não dizer: Falar de grupo, prêmio, vaga ou garantia de resultados.",True,,1337,104,0.0006610999999999,1,gemini-3.5-flash-lite,ok
+cs,u_749bfb76,Ativos em ambiente fechado,,"Contexto: A pessoa treina funcional e mantém o ritmo de um dia por semana.
+Oferta: Apresentar o desafio de 6 semanas no app.
+Não dizer: Citar nota de risco ou prometer resultados.",True,,1340,94,0.000637,1,gemini-3.5-flash-lite,ok
+whatsapp,u_8bd9b831,Recém-chegados,,"Para quem está começando na corrida duas vezes por semana, o desafio de 6 semanas traz um plano prático para evoluir. Para participar, abra o app e acesse a aba Desafios.",True,,1353,89,0.0006284,1,gemini-3.5-flash-lite,ajustar: Não precisa especificar o 2x por semana
+whatsapp,u_e85a73b1,Recém-chegados,,"Para evoluir na corrida, o desafio de 6 semanas traz um plano pronto para você seguir. Abra o app e toque em Desafios para entrar.",True,,1354,80,0.0006062,1,gemini-3.5-flash-lite,ok
+whatsapp,u_91ad0c93,Ativos em ambiente fechado,,"Você já faz seu treino de força toda semana. O desafio de 6 semanas te dá um plano prático para seguir agora. Para entrar, abra o app e toque em Desafios 🏋️",True,,1322,90,0.0006215999999999,1,gemini-3.5-flash-lite,ok
+whatsapp,u_63c0c6ea,Ativos ao ar livre,,"Você corre três vezes por semana ao ar livre. O desafio de 6 semanas te dá um plano para continuar evoluindo. Para entrar, abra o app e toque em Desafios.",True,,1320,87,0.0006135,1,gemini-3.5-flash-lite,"ajustar: Não precisa especificar quantas vezes ele corre e onde; isso é informação nossa, não precisa chegar na pessoa"
+push,u_8bd9b831,Recém-chegados,,"Para evoluir na sua corrida, conheça o desafio de 6 semanas no app. Abra Desafios para entrar. 🏃",True,,1353,76,0.0005959,1,gemini-3.5-flash-lite,ok
+push,u_0f1e4105,Recém-chegados,,Bons treinos na corrida! O desafio de 6 semanas te dá um plano para seguir. Abra o app e toque em Desafios.,True,,2704,156,0.0012012,2,gemini-3.5-flash-lite,ok
+push,u_ca5623ba,Ativos ao ar livre,,Continue sua caminhada com o desafio de 6 semanas. Abra o app e acesse a aba Desafios.,True,,1335,72,0.0005805,1,gemini-3.5-flash-lite,ok
+push,u_c2a432a9,Recém-chegados,,"Para quem corre, o desafio de 6 semanas traz um plano sob medida. Abra o app e acesse a aba Desafios.",True,,1338,76,0.0005914,1,gemini-3.5-flash-lite,ok
+push,u_09ad544d,Ativos ao ar livre,,"Continue firme na corrida com o plano do desafio de 6 semanas. Para entrar, abra a aba Desafios no app.",True,,1336,74,0.0005857999999999,1,gemini-3.5-flash-lite,ok
+email,u_8bd9b831,Recém-chegados,Um plano novo para a sua corrida,"Para quem está começando na corrida, o desafio de 6 semanas é uma ótima pedida. Ele traz um plano completo para organizar seus treinos de duas vezes por semana. Para conferir, basta abrir o aplicativo e acessar a aba de Desafios.",True,,1353,108,0.0006759,1,gemini-3.5-flash-lite,ok
+email,u_0f1e4105,Recém-chegados,Um plano novo para sua corrida,"Que bom ter você por aqui para correr três vezes por semana. Para organizar sua rotina, criamos o desafio de 6 semanas com um plano exclusivo para você seguir. O objetivo é ajudar a manter o foco nos seus treinos de corrida. Para começar, abra o app e acesse a aba Desafios. Esperamos que goste da novidade!",False,"Não há frase de propaganda (""que bom ter/ver você"")",2704,240,0.0014111999999999,2,gemini-3.5-flash-lite,"ajustar: Tirar o 3x por semana. Pode manter o ""que bom ter você por aqui"": fica no limite da propaganda, mas nesse tom está próximo e simpático."
+email,u_ca5623ba,Ativos ao ar livre,Um plano novo para sua caminhada,"Olá.
+
+Você tem o hábito de caminhar ao ar livre e busca manter uma rotina firme.
+
+O desafio de 6 semanas traz um plano estruturado para organizar seus passos.
+
+Para participar, abra o app e acesse a aba Desafios.
+
+Abraços,
+Equipe Vitaliza",True,,2670,229,0.0013735,2,gemini-3.5-flash-lite,ok
+email,u_c2a432a9,Recém-chegados,Um plano para sua corrida,"Que bom ver você correndo por aqui.
+
+Para organizar seus dias de treino, vale a pena conhecer o desafio de 6 semanas. Ele traz um plano direto no app para você seguir.
+
+Para começar, abra o aplicativo e toque em Desafios.",False,"Não há frase de propaganda (""que bom ter/ver você"")",2676,228,0.0013728,2,gemini-3.5-flash-lite,ok
+email,u_09ad544d,Ativos ao ar livre,Um plano novo para sua corrida,"Você costuma correr duas vezes por semana. O desafio de 6 semanas te dá um plano para seguir na sua rotina de treinos. Para ver os detalhes, abra o aplicativo e toque em Desafios.",True,,1336,99,0.0006483,1,gemini-3.5-flash-lite,ok
+whatsapp,u_6b89a83b,Ativos ao ar livre,,"Já faz alguns dias da sua última corrida. Que tal retomar o ritmo com o desafio de 6 semanas? Para participar, abra o app e acesse a aba Desafios.",False,"Não há termo proibido (pressão); Não há frase de propaganda (""que tal"")",2672,171,0.0012291,2,gemini-3.5-flash-lite,ajustar: Não perca a consistência! O desafio de 6 semanas te ajuda a manter o ritmo com um plano claro.
