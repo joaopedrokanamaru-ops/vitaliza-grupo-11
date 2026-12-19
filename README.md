@@ -85,9 +85,12 @@ mensagem escrita pela IA, com as checagens e o custo. Ele não envia nada a ning
 | Ativar | `.venv\Scripts\Activate.ps1` | `source .venv/bin/activate` |
 | Instalar | `pip install -r app/requirements.txt` | `pip install -r app/requirements.txt` |
 
-**2. Conferir os arquivos.** A pasta `app/dados/` precisa ter `modelo_final_30set.joblib.xz` (o modelo) e
-`base_app_30set.parquet` (os assinantes). Quem tem `dados/processados/` completo pode gerar os dois com
-`python app/preparar_dados.py`.
+**2. Os arquivos já vêm no repositório.** A pasta `app/dados/` traz `modelo_final_30set.joblib.xz` (o modelo do
+notebook 59, comprimido, 12 MB) e `base_app_30set.parquet` (os 12.498 assinantes de 30/09: código, data de início,
+as 29 variáveis do modelo e o segmento, sem nome, e-mail nem texto livre). Não é preciso gerar nada. Quem tem
+`dados/processados/` completo pode refazer a tabela com `python app/preparar_dados.py`, mas não deve trocar o modelo
+por um retreino: as notas mudam um pouco (474 saídas contra 470 na lista de 1.800, no teste do João) e 5 dos 83 testes,
+que conferem a nota exata, falham.
 
 **3. Abrir a tela.** `python -m streamlit run app/app.py`, em http://127.0.0.1:8501. Os exemplos da barra lateral
 cobrem cada caso: WhatsApp, push e e-mail, atendimento (CS), risco baixo, Inativo, Esfriando e grupo controle. A tela segue de cima para baixo: quem é a pessoa, o risco, se recebe contato e por quê, a mensagem e a conferência; o que é técnico fica nas partes "Por dentro" e "Detalhes técnicos".
