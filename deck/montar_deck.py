@@ -41,6 +41,13 @@ NAO_PODE = {
     "17,2%": "nota média do modelo v2 é 17,4% (notebook 59, com a conquista)",
     "14,2%": "Esfriando sem contato é 14,3% nos slides (notebook 57, seção 2)",
     "Sete riscos": "o slide 6 tem quatro riscos",
+    "540 saídas": "sem Inativos e Esfriando, o modelo pega 470 e a regra 259 (notebook 60, seção 2)",
+    "24,8": "risco de contatar quem não devia é R$ 24,7 mil (planilha do ROI, aba Riscos em R$)",
+    "3,7 a 11,7": "risco do modelo envelhecer é R$ 7,4 a 13,8 mil (planilha do ROI)",
+    "169 dos 494": "188 dos 494 Inativos teriam nota para entrar (notebook 60, seção 5)",
+    "R$ 53": "nível só de push e e-mail custa R$ 35 por mês (planilha do ROI, com o custo de IA medido)",
+    "359%": "ROI base é 363% com o custo de IA medido (planilha do ROI de 18/12)",
+    "R$ 5.517": "custo total é R$ 5.475 com o custo de IA medido (planilha do ROI de 18/12)",
 }
 
 
