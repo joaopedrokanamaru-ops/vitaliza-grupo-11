@@ -1,0 +1,20 @@
+﻿corte,base,lista,pessoas,saidas,precisao,recall,inativos_ou_esfriando
+CS (300),sem Inativos e Esfriando (o plano),modelo,300,136,0.4533333333333333,0.09264305177111716,0
+CS (300),sem Inativos e Esfriando (o plano),regra simples (mais dias sem treinar),300,55,0.18333333333333332,0.03746594005449591,0
+CS (300),sem Inativos e Esfriando (o plano),sorteio,300,29,0.09666666666666666,0.019754768392370572,0
+CS (300),com todos (versão até 17/12),modelo,300,139,0.4633333333333333,0.0946866485013624,51
+CS (300),com todos (versão até 17/12),regra simples (mais dias sem treinar),300,84,0.28,0.05722070844686648,300
+CS (300),com todos (versão até 17/12),sorteio,300,36,0.12,0.02452316076294278,58
+nível 1: CS + WhatsApp (1.800),sem Inativos e Esfriando (o plano),modelo,1800,470,0.2611111111111111,0.3201634877384196,0
+nível 1: CS + WhatsApp (1.800),sem Inativos e Esfriando (o plano),regra simples (mais dias sem treinar),1800,259,0.1438888888888889,0.17643051771117166,0
+nível 1: CS + WhatsApp (1.800),sem Inativos e Esfriando (o plano),sorteio,1800,192,0.10666666666666667,0.1307901907356948,0
+nível 1: CS + WhatsApp (1.800),com todos (versão até 17/12),modelo,1800,540,0.3,0.3678474114441417,401
+nível 1: CS + WhatsApp (1.800),com todos (versão até 17/12),regra simples (mais dias sem treinar),1800,420,0.23333333333333334,0.28610354223433243,1569
+nível 1: CS + WhatsApp (1.800),com todos (versão até 17/12),sorteio,1800,219,0.12166666666666667,0.14918256130790192,344
+"nível 2: push e e-mail (30% = 3,506)",sem Inativos e Esfriando (o plano),modelo,3506,669,0.19081574443810612,0.45572207084468663,0
+"nível 2: push e e-mail (30% = 3,506)",sem Inativos e Esfriando (o plano),regra simples (mais dias sem treinar),3506,451,0.12863662293211636,0.3072207084468665,0
+"nível 2: push e e-mail (30% = 3,506)",sem Inativos e Esfriando (o plano),sorteio,3506,368,0.10496292070735881,0.2506811989100817,0
+"nível 2: push e e-mail (30% = 3,506)",com todos (versão até 17/12),modelo,3506,841,0.239874500855676,0.5728882833787466,816
+"nível 2: push e e-mail (30% = 3,506)",com todos (versão até 17/12),regra simples (mais dias sem treinar),3506,648,0.18482601254991443,0.44141689373297005,2066
+"nível 2: push e e-mail (30% = 3,506)",com todos (versão até 17/12),sorteio,3506,431,0.12293211637193383,0.2935967302452316,611
+"nota ≥ 0,25 (aula de 26/11)",com todos (versão até 17/12),modelo,2503,694,0.27726727926488215,0.47275204359673023,571
